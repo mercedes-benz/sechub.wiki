@@ -40,8 +40,8 @@ SecHub server orchestrates different security tools by one API layer. Users call
 ==== What do you still need?
 - An existing security infrastructure which can be managed by SecHub!
   SecHub gives you central point for your build pipeline, your delivery chain etc. It helps to integrate, but it
-  does not contain security tools.
-  any products. 
+  does not contain any security tools itself.
+
 
 === Which security tools are currently supported?
 NOTE: Currently only 3 tools (commercial products) are supported, but we will integrate more (and also open source tools) in near future!

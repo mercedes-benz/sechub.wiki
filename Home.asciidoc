@@ -52,7 +52,7 @@ NOTE: Currently only 3 tools (commercial products) are supported, but we will in
 
 == Documentation
 SecHub has got much documentation available in Asciidoc format.
-We start creating github pages to bring them available online in pretty rendered html pges.
+We start creating github pages to bring them available online in pretty rendered html pages.
 
 At the moment you can read or generate documentation as described at https://github.com/Daimler/sechub/tree/master/sechub-doc
 

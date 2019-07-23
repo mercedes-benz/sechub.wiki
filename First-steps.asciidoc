@@ -1,0 +1,13 @@
+== Development setup
+
+Please refer to + 
+https://github.com/Daimler/sechub/blob/master/sechub-doc/src/docs/asciidoc/documents/techdoc/01_development_setup.adoc
+
+== Build setup 
+
+Please refer to + 
+https://github.com/Daimler/sechub/blob/master/sechub-doc/src/docs/asciidoc/documents/techdoc/05_build.adoc
+
+
+
+

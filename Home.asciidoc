@@ -27,7 +27,8 @@ SecHub server orchestrates different security tools by one API layer. Users call
 - mitigate affects to your projects
 - by just one single JSON file
 
-==== How does it work?
+==== How does it work ?
+===== User perspective
 1. Inside a JSON file security setup is defined (e.g. code scan, infra scan, web scan,...)
 2. REST API or small native client (which is more convenient) is used to create a SecHub job
 3. SecHub Job execution can be done 
@@ -35,6 +36,15 @@ SecHub server orchestrates different security tools by one API layer. Users call
    - asynchronous (does not break build)
 4. Overview reports with listed vulnerabilities can be downloaded in JSON or HTML output format.
 5. Exact details are still provided by tools, but can be easily access by SecHub reports with included links
+
+===== Server perspective
+1. Server manages different SecHub Jobs
+2. A job belongs to a SecHub project
+3. A job can only be triggered by an user being a member of a project
+4. A project has a whitelist of URLs/IPs - so accidently scanning of other IPs/URLs is not possible...
+5. Depending on the JSON configuration different product executors are started
+6. The product executor communicates with a security product by a dedicated product adapter.
+7. The product results are collected by SERECO (SecHub report collector)
 
 
 ==== What do you still need?

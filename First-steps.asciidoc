@@ -1,3 +1,6 @@
+== GitHub pages
+At the moment first steps are only available inside origin asciidoc files (see following text parts) but will be available as github pages in near future.
+
 == Development setup
 
 Please refer to + 

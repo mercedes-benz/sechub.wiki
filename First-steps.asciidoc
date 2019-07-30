@@ -1,3 +1,13 @@
+:toc:
+
+ifdef::env-github[]
+:tip-caption: :bulb:
+:note-caption: :information_source:
+:important-caption: :heavy_exclamation_mark:
+:caution-caption: :fire:
+:warning-caption: :warning:
+endif::[]
+
 == GitHub pages
 At the moment first steps are only available inside origin asciidoc files (see following text parts) but will be available as github pages in near future.
 
@@ -5,6 +15,52 @@ At the moment first steps are only available inside origin asciidoc files (see f
 
 Please refer to + 
 https://github.com/Daimler/sechub/blob/master/sechub-doc/src/docs/asciidoc/documents/techdoc/01_development_setup.adoc
+
+== Test with mocked environment
+
+SecHub is able to use a mocked security infrastructure environment - so much easier to develop and test.
+
+=== Start integration test server with mocked products
+In integration test server mode the server is able to handle some things in a convenient style for developers:
+- fixed password
+- easy to fill with test data
+- remembers emails
+- ... more
+
+WARNING: But never use integration test server in production!!!!!
+
+Simplest way to start an integration test server with mocked product executors, is to call
+----
+./gradlew startIntegrationTestServer
+----
+from root folder.
+
+TIP: Of course you can do this from your IDE as well, or even with real products. Please refer to https://github.com/Daimler/sechub/blob/master/sechub-doc/src/docs/asciidoc/sechub-techdoc.adoc for more details.
+
+=== Developer Admin UI
+==== Launch from IDE
+NOTE: This is a very spartanic admin UI, only for developers - but it works.
+
+Launch `com.daimler.sechub.developertools.admin.ui.DeveloperAdministrationUI` with
+----
+-Dsechub.developertools.admin.integrationtestserver=true
+-Dsechub.developertools.admin.server=localhost
+-Dsechub.developertools.admin.serverport=8443
+-Dsechub.developertools.admin.userid=int-test_superadmin
+-Dsechub.developertools.admin.apitoken=int-test_superadmin-pwd
+----
+==== Create automated test data (scenario3)
+Just execute `Create TestData` action from main menu as shown in next picture:
+
+image::https://user-images.githubusercontent.com/11644753/62137011-862f1c00-b2e5-11e9-9840-27c65d5f7255.png[SecHub developer admin UI - create test scenario 3 data]
+
+After this action has been executed, you will have
+user `scenario3_user1` assigned to `scenario3_project`
+
+==== Next steps
+You can now try out further UI action or test sechub by client or REST API.
+As server you have to use `localhost` and port `8443` thats all.
+
 
 == Build setup 
 

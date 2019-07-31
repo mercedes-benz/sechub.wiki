@@ -1,1 +1,0 @@
-Please look at https://github.com/Daimler/sechub/releases

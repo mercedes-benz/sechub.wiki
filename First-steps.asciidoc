@@ -8,8 +8,18 @@ ifdef::env-github[]
 :warning-caption: :warning:
 endif::[]
 
-== GitHub pages
+== Documentation
+=== GitHub pages
 At the moment first steps are only available inside origin asciidoc files (see following text parts) but will be available as github pages in near future.
+
+=== Generate documentation 
+
+Just call 
+----
+./gradlew documentation
+----
+
+from root folder of cloned repository. After gradle task has finished, you will find documents (techdoc, architecture, REST APi, ...) in PDF and HTML format at `/sechub-doc/build/asciidoc`.
 
 == Development setup
 

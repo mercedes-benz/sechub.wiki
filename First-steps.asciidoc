@@ -10,7 +10,7 @@ endif::[]
 
 == Documentation
 === GitHub pages
-At the moment first steps are only available inside origin asciidoc files (see following text parts) but will be available as github pages in near future.
+Please look at https://daimler.github.io/sechub/ here you find links to latest SecHub documentation readable online.
 
 === Generate documentation 
 

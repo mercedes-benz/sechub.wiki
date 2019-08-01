@@ -24,7 +24,8 @@ from root folder of cloned repository. After gradle task has finished, you will 
 == Development setup
 
 Please refer to + 
-https://github.com/Daimler/sechub/blob/master/sechub-doc/src/docs/asciidoc/documents/techdoc/01_development_setup.adoc
+https://daimler.github.io/sechub/latest/sechub-techdoc.html#development-setup[Online documentation] or direct 
+https://github.com/Daimler/sechub/blob/master/sechub-doc/src/docs/asciidoc/documents/techdoc/01_development_setup.adoc[Asciidoc file]
 
 == Test with mocked environment
 
@@ -37,7 +38,7 @@ In integration test server mode the server is able to handle some things in a co
 - remembers emails
 - ... more
 
-WARNING: But never use integration test server in production!!!!!
+WARNING: Never use integration test server in production!!!!!
 
 Simplest way to start an integration test server with mocked product executors, is to call
 ----
@@ -45,7 +46,7 @@ Simplest way to start an integration test server with mocked product executors, 
 ----
 from root folder.
 
-TIP: Of course you can do this from your IDE as well, or even with real products. Please refer to https://github.com/Daimler/sechub/blob/master/sechub-doc/src/docs/asciidoc/sechub-techdoc.adoc for more details.
+TIP: Of course you can do this from your IDE as well, or even with real products. Please refer to https://daimler.github.io/sechub/latest/sechub-techdoc.html#test-use-real-products[online technical documentation] for more details.
 
 === Developer Admin UI
 ==== Launch from IDE

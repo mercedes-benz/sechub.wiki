@@ -1,18 +1,20 @@
 == Documentation
 Documentation is always done in english language.
 
-=== New features
-When it comes to complete new features, use cases events etc. we want to have the documentation updated.
-Some parts are also automatically documented.
+=== General
+Please look at https://daimler.github.io/sechub/latest/sechub-techdoc.html#section-documentation[online documentation] for details about documentation.
 
-Please refer to https://github.com/Daimler/sechub/blob/master/sechub-doc/src/docs/asciidoc/documents/techdoc/04_documentation.adoc
+=== New features
+When it comes to complete new features, use cases, events etc. We want to have the documentation updated.
+Some parts are also automatically documented.
 
 == Same development setup
 Of course it depends on you which kind of IDE you use for development. But we have some defaults defined - e.g. for git configuration which should be used.
 
-Please refer to https://github.com/Daimler/sechub/blob/master/sechub-doc/src/docs/asciidoc/documents/techdoc/01_development_setup.adoc
+Please look at https://daimler.github.io/sechub/latest/sechub-techdoc.html#development-setup[online documentation] for details or refer to https://github.com/Daimler/sechub/blob/master/sechub-doc/src/docs/asciidoc/documents/techdoc/01_development_setup.adoc[AsciiDoc file] source.
 
 == Coding conventions
-Please refer to https://github.com/Daimler/sechub/blob/master/sechub-doc/src/docs/asciidoc/documents/techdoc/03_coding_conventions.adoc
+
+Please look at https://daimler.github.io/sechub/latest/sechub-techdoc.html#section-coding-conventions[online documentation] for details or refer to https://github.com/Daimler/sechub/blob/master/sechub-doc/src/docs/asciidoc/documents/techdoc/03_coding_conventions.adoc[AsciiDoc file] source.
 
 

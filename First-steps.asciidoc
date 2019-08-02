@@ -21,6 +21,14 @@ Just call
 
 from root folder of cloned repository. After gradle task has finished, you will find documents (techdoc, architecture, REST APi, ...) in PDF and HTML format at `/sechub-doc/build/asciidoc`.
 
+== Releated videos
+=== How to setup SecHub from scratch and bring an integration test server instance alive
+image::https://img.youtube.com/vi/l5cAFboEodk/0.jpg[link="https://youtu.be/l5cAFboEodk"]
+
+It shows how to setup SecHub from scratch and bring an integration test server instance alive with mocked product adapters.
+
+This is a nice way to test SecHub, write integration tests, etc., or just to play around ...
+
 == Development setup
 
 Please refer to + 

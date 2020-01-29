@@ -11,7 +11,7 @@ Is described at https://github.com/Daimler/sechub/projects/1[release project pag
 === History
 Finished releases, corresponding artifacts etc. can be found at https://github.com/Daimler/sechub/releases[releases].
 
-We use https://github.com/Daimler/sechub/milestones?state=closed[closed milestones] as release letters and link them inside the releases.
+We use https://github.com/Daimler/sechub/milestones?state=closed[closed milestones] as release letters and link them inside the releases. For an example look at https://github.com/Daimler/sechub/releases/tag/v0.13.1-server[`v0.13.1-server` release]
 
 == Branching model
 We have following standard branches

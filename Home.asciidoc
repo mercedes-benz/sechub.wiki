@@ -61,11 +61,7 @@ NOTE: Currently only 3 tools (commercial products) are supported, but we will in
 - Nessus _(but unfortunately REST API has changed/terminated in new version)_
 
 == Documentation
-SecHub has got much documentation available in Asciidoc format.
-With every release or bugfixes in documentation will be generated and made available at 
-https://daimler.github.io/sechub/
-
-If you want to have the newest documentation you can read or generate documentation as described at https://github.com/Daimler/sechub/tree/master/sechub-doc
+Please refer to https://github.com/Daimler/sechub/wiki/Documentation[documentation wiki page]
 
 
 

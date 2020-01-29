@@ -1,0 +1,28 @@
+:toc-title: Collaboration documentation
+:toc:
+
+== Release
+=== Planning
+We use GitHub milestones for release planning (see https://github.com/Daimler/sechub/milestones?state=closed[milestones]). So milestones are named to be easy mapped to releases.
+
+=== How to release...
+Is described at https://github.com/Daimler/sechub/projects/1[release project page].
+
+=== History
+Finished releases, corresponding artifacts etc. can be found at https://github.com/Daimler/sechub/releases[releases].
+
+We use https://github.com/Daimler/sechub/milestones?state=closed[closed milestones] as release letters and link them inside the releases.
+
+== Branching model
+We have following standard branches
+
+- `master` +
+  Master branch is used for releases. Will always represent latest version and is always merged from `develop` or `hotfix` branch.
+- `develop` +
+  Here the development of the next releases is done. +
+  For every new feature we normally create a corresponding feature branch with name pattern: `feature-${issueNr}-${shortDescription}`. For example: Issue https://github.com/Daimler/sechub/issues/68[#68] should have a feature branch named `feature-68-optimize-codescan-result-report` +
+  For minor changes we have a special minor change issue and also a corresponding minor change branch
+- `hotfix` +
+  We use this for urgent fixes of an already deployed version and is only related to master (release) branch.
+  E.g. we have released version `0.13.0` and started developed of new features in feature branch and decendants. After a while we have found a problem in released version `0.13.0`. In this case we merge `master` to `hotfix` fix the problem inside the `hotfix` branch, merge solution back to `master` and start a release of ``0.13.1` as described at https://github.com/Daimler/sechub/projects/1
+

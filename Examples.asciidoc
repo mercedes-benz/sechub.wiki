@@ -10,8 +10,6 @@ endif::[]
 
 
 
-Here some examples
-
 == Simple example report
 This is an example containing only one "yellow" finding - so easy to understand. 
 

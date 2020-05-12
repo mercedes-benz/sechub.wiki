@@ -25,3 +25,15 @@ NOTE: The JSON report will be extended in future, but always be downward compati
 
 You can download https://github.com/Daimler/sechub/blob/develop/sechub-other/examples/sechub-reports/codescan-checkmarx-one-yellow-finding-result-beautified.json[beautified JSON] or the https://github.com/Daimler/sechub/blob/develop/sechub-other/examples/sechub-reports/codescan-checkmarx-one-yellow-finding-result.json[origin JSON ] report for last picture.
 
+== "Real life" report example 
+Here a real output from an older SecHub scan (scanned itself) - you will find output files to download below picture.
+
+NOTE: The scan was done with SecHub server V0.14.0
+
+image::https://github.com/Daimler/sechub/wiki/download/examples/sechub-report-6199731506976218894_f1d02a9d-5e1b-4f52-99e5-401854ccf936.png[HTLM report image]
+
+=== Download
+- https://github.com/Daimler/sechub/wiki/download/examples/sechub-report-6199731506976218894_f1d02a9d-5e1b-4f52-99e5-401854ccf936.html[HTML report]
+
+- https://github.com/Daimler/sechub/wiki/download/examples/sechub-report-6199731506976218894_f1d02a9d-5e1b-4f52-99e5-401854ccf936.json[JSON report]
+

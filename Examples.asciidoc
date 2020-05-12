@@ -1,0 +1,27 @@
+:toc:
+
+ifdef::env-github[]
+:tip-caption: :bulb:
+:note-caption: :information_source:
+:important-caption: :heavy_exclamation_mark:
+:caution-caption: :fire:
+:warning-caption: :warning:
+endif::[]
+
+
+
+Here some examples
+
+== Simple example report
+This is an example containing only one "yellow" finding - so easy to understand. 
+
+=== HTML variant
+image::https://user-images.githubusercontent.com/11644753/66747968-3bee1d80-ee86-11e9-9f35-406dd909820e.png[HTML report]
+
+=== JSON variant
+image::https://user-images.githubusercontent.com/11644753/66748627-f6caeb00-ee87-11e9-97b2-7538107bd4c4.png[JSON report (source formatted)]
+
+NOTE: The JSON report will be extended in future, but always be downward compatible.
+
+You can download https://github.com/Daimler/sechub/blob/develop/sechub-other/examples/sechub-reports/codescan-checkmarx-one-yellow-finding-result-beautified.json[beautified JSON] or the https://github.com/Daimler/sechub/blob/develop/sechub-other/examples/sechub-reports/codescan-checkmarx-one-yellow-finding-result.json[origin JSON ] report for last picture.
+

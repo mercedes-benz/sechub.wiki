@@ -1,0 +1,73 @@
+:toc:
+
+== About PDS
+PDS stands for `Product Delegation Server` and is a way to provide easy integration of CLI tools having no REST interface.
+It was introduced with https://github.com/Daimler/sechub/releases/tag/v0.16.0-server[v0.16.0-server]
+
+Documentation (and more details) can be found at https://daimler.github.io/sechub/latest/sechub-product-delegation-server.html
+
+== Quickstart
+Here some hints about starting a PDS server instance.
+
+=== Mising certificates
+When you want to initial start/create a `PDS` server from scratch you will have no local developer certificate available and the PDS server will complain on startup phase with a message like:
+
+----
+org.springframework.context.ApplicationContextException: Unable to start web server; nested exception is org.springframework.boot.web.server.WebServerException: Could not load key store 'null'
+               at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.onRefresh(ServletWebServerApplicationContext.java:156)
+               at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:544)
+               at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:141)
+               at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:747)
+               at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:397)
+               at org.springframework.boot.SpringApplication.run(SpringApplication.java:315)
+               at org.springframework.boot.SpringApplication.run(SpringApplication.java:1226)
+               at org.springframework.boot.SpringApplication.run(SpringApplication.java:1215)
+               at com.daimler.sechub.pds.ProductDelegationServerApplication.main(ProductDelegationServerApplication.java:13)
+               at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+               at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+               at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+               at java.base/java.lang.reflect.Method.invoke(Method.java:566)
+               at org.springframework.boot.loader.MainMethodRunner.run(MainMethodRunner.java:48)
+               at org.springframework.boot.loader.Launcher.launch(Launcher.java:87)
+               at org.springframework.boot.loader.Launcher.launch(Launcher.java:51)
+               at org.springframework.boot.loader.JarLauncher.main(JarLauncher.java:52)
+Caused by: org.springframework.boot.web.server.WebServerException: Could not load key store 'null'
+               at org.springframework.boot.web.embedded.tomcat.SslConnectorCustomizer.configureSslKeyStore(SslConnectorCustomizer.java:128)
+               at org.springframework.boot.web.embedded.tomcat.SslConnectorCustomizer.configureSsl(SslConnectorCustomizer.java:88)
+               at org.springframework.boot.web.embedded.tomcat.SslConnectorCustomizer.customize(SslConnectorCustomizer.java:57)
+               at org.springframework.boot.web.embedded.tomcat.TomcatServletWebServerFactory.customizeSsl(TomcatServletWebServerFactory.java:339)
+               at org.springframework.boot.web.embedded.tomcat.TomcatServletWebServerFactory.customizeConnector(TomcatServletWebServerFactory.java:317)
+               at org.springframework.boot.web.embedded.tomcat.TomcatServletWebServerFactory.getWebServer(TomcatServletWebServerFactory.java:183)
+               at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.createWebServer(ServletWebServerApplicationContext.java:180)
+               at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.onRefresh(ServletWebServerApplicationContext.java:153)
+               ... 16 common frames omitted
+Caused by: java.lang.IllegalArgumentException: Resource location must not be null
+               at org.springframework.util.Assert.notNull(Assert.java:198)
+               at org.springframework.util.ResourceUtils.getURL(ResourceUtils.java:130)
+               at org.springframework.boot.web.embedded.tomcat.SslConnectorCustomizer.configureSslKeyStore(SslConnectorCustomizer.java:125)
+               ... 23 common frames omitted
+
+
+----
+
+=== Solution/Fix
+
+==== Development
+At development phase you can simply create this by calling
+`./gradlew ensureLocalhostCertificate` to generate a local certificate - enough for development
+
+==== Production
+Set environment variables:
+- `PDS_SSL_KEYSTORE_TYPE` to certificate type (e.g. PKCS12)
+- `PDS_SSL_KEYSTORE_LOCATION` to location of key store (e.g. "file:/var/server/certificate/prod-keystore.p12" )
+- `PDS_SSL_KEYSTORE_PASSWORD` your keystore password
+- `PDS_SSL_KEYSTORE_ALIAS` your alias used inside your key file
+
+==== Where is certificate lookup defined?
+It is defined in spring profile "pds_server" - e.g. for branch "develop" you can look at https://github.com/Daimler/sechub/blob/develop/sechub-pds/src/main/resources/application-pds_server.yml
+
+
+
+
+
+

@@ -6,10 +6,10 @@ It was introduced with https://github.com/Daimler/sechub/releases/tag/v0.16.0-se
 
 Documentation (and more details) can be found at https://daimler.github.io/sechub/latest/sechub-product-delegation-server.html
 
-== Quickstart
-Here some hints about starting a PDS server instance.
+== PDS FAQ
+Here some hints about starting and troubleshooting
 
-=== Mising certificates
+=== I cannot start server, it's complaining about certificates
 When you want to initial start/create a `PDS` server from scratch you will have no local developer certificate available and the PDS server will complain on startup phase with a message like:
 
 ----
@@ -50,20 +50,22 @@ Caused by: java.lang.IllegalArgumentException: Resource location must not be nul
 
 ----
 
-=== Solution/Fix
+==== Solution/Fix
 
-==== Development
+===== Development
 At development phase you can simply create this by calling
 `./gradlew ensureLocalhostCertificate` to generate a local certificate - enough for development
 
-==== Production
-Set environment variables:
+When you use pds_dev profile to start this will be automatically used - so your are done.
+
+===== Production
+You have to set following environment variables:
 - `PDS_SSL_KEYSTORE_TYPE` to certificate type (e.g. PKCS12)
 - `PDS_SSL_KEYSTORE_LOCATION` to location of key store (e.g. "file:/var/server/certificate/prod-keystore.p12" )
 - `PDS_SSL_KEYSTORE_PASSWORD` your keystore password
 - `PDS_SSL_KEYSTORE_ALIAS` your alias used inside your key file
 
-==== Where is certificate lookup defined?
+===== Where is certificate lookup defined?
 It is defined in spring profile "pds_server" - e.g. for branch "develop" you can look at https://github.com/Daimler/sechub/blob/develop/sechub-pds/src/main/resources/application-pds_server.yml
 
 

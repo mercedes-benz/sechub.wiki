@@ -9,6 +9,29 @@ Documentation (and more details) can be found at https://daimler.github.io/sechu
 == PDS FAQ
 Here some hints about starting and troubleshooting
 
+=== How can I test PDS server feature when cloning repository from scratch?
+
+```
+git clone https://github.com/Daimler/sechub.git
+cd sechub
+./gradlew ensureLocalhostCertificate build startIntegrationTestPDS
+```
+
+This will generate a random certificate for development and start an PDS server in `integrationtest` profile which uses former generated (self signed) certificate.
+
+*And what now?*
+We build a standalone (developer) admin UI - as long as there is no dedicated WebUI avaible for SecHub we will use this developer tool.
+After build we copy script to lib folder and start admin Ui:
+```
+./gradlew buildDeveloperAdminUI
+cp sechub-developertools/scripts/launch-developer-admin-ui sechub-developertools/build/libs/launch-developer-admin-ui
+cd sechub-developertools/build/libs/
+./launch-developer-admin-ui
+```
+
+
+
+
 === I cannot start server, it's complaining about certificates
 When you want to initial start/create a `PDS` server from scratch you will have no local developer certificate available and the PDS server will complain on startup phase with a message like:
 

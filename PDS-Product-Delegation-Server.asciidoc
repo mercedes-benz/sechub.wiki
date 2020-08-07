@@ -28,6 +28,7 @@ cp sechub-developertools/scripts/launch-developer-admin-ui sechub-developertools
 cd sechub-developertools/build/libs/
 ./launch-developer-admin-ui
 ```
+Now you can check if PDS server is alive:
 
 
 

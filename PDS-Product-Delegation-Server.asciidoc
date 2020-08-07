@@ -26,9 +26,14 @@ After build we copy script to lib folder and start admin Ui:
 ./gradlew buildDeveloperAdminUI
 cp sechub-developertools/scripts/launch-developer-admin-ui sechub-developertools/build/libs/launch-developer-admin-ui
 cd sechub-developertools/build/libs/
-./launch-developer-admin-ui
+
 ```
 Now you can check if PDS server is alive:
+
+just call the script:
+```
+./launch-developer-admin-ui
+```
 
 image::https://user-images.githubusercontent.com/11644753/89655493-81bf1b00-d8ca-11ea-903c-4df45d037d12.png[]
 
@@ -36,6 +41,7 @@ image::https://user-images.githubusercontent.com/11644753/89655493-81bf1b00-d8ca
 Copy launch-developer-admin-ui (e.g. to launch-DAUI-PROD1) and customize exported variables to your wanted server variant.
 Then start this script and you are done
 
+Of course its portable - you just need to copy your script and sechub-developer-admin-ui-$DAUI_VERSION.jar at any location you like.
 
 === I cannot start server, it's complaining about certificates
 When you want to initial start/create a `PDS` server from scratch you will have no local developer certificate available and the PDS server will complain on startup phase with a message like:

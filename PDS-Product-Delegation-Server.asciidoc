@@ -43,6 +43,8 @@ Then start this script and you are done
 
 Of course its portable - you just need to copy your script and sechub-developer-admin-ui-$DAUI_VERSION.jar at any location you like.
 
+There is a https://youtu.be/CoaXWSzwu9g[YouTube Video] available showing described steps in action.
+
 === I cannot start server, it's complaining about certificates
 When you want to initial start/create a `PDS` server from scratch you will have no local developer certificate available and the PDS server will complain on startup phase with a message like:
 

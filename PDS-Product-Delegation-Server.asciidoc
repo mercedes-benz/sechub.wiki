@@ -30,7 +30,11 @@ cd sechub-developertools/build/libs/
 ```
 Now you can check if PDS server is alive:
 
+image::https://user-images.githubusercontent.com/11644753/89655493-81bf1b00-d8ca-11ea-903c-4df45d037d12.png[]
 
+* And how to check not integration test but my PDS server (e.g. in production?)
+Copy launch-developer-admin-ui (e.g. to launch-DAUI-PROD1) and customize exported variables to your wanted server variant.
+Then start this script and you are done
 
 
 === I cannot start server, it's complaining about certificates

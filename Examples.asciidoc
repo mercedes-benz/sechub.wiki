@@ -11,7 +11,7 @@ endif::[]
 
 
 == Simple example report
-This is an example containing only one "yellow" finding - so easy to understand. 
+This is an example containing only one "yellow" finding - so easy to understand.
 
 === HTML variant
 image::https://user-images.githubusercontent.com/11644753/66747968-3bee1d80-ee86-11e9-9f35-406dd909820e.png[HTML report]
@@ -23,7 +23,7 @@ NOTE: The JSON report will be extended in future, but always be downward compati
 
 You can download https://github.com/Daimler/sechub/blob/develop/sechub-other/examples/sechub-reports/codescan-checkmarx-one-yellow-finding-result-beautified.json[beautified JSON] or the https://github.com/Daimler/sechub/blob/develop/sechub-other/examples/sechub-reports/codescan-checkmarx-one-yellow-finding-result.json[origin JSON ] report for last picture.
 
-== "Real life" report example 
+== "Real life" report example
 Here a real output from an older SecHub scan (scanned itself) - you will find output files to download below picture.
 
 NOTE: The scan was done with SecHub server V0.14.0
@@ -36,7 +36,7 @@ image::https://github.com/Daimler/sechub/wiki/download/examples/sechub-report-61
 - https://github.com/Daimler/sechub/wiki/download/examples/sechub-report-6199731506976218894_f1d02a9d-5e1b-4f52-99e5-401854ccf936.json[JSON report]
 
 == Jenkins integration example
-A working example of a Jenkinsfile can be found within the SecHub project in the `continous-integration-multibranch-pipeline.jenkins` file.
+A working example of a Jenkinsfile can be found within the SecHub project in the https://github.com/Daimler/sechub/blob/develop/continous-integration-multibranch-pipeline.jenkins[continous-integration-multibranch-pipeline.jenkins] file.
 
 For the documentation of the SecHub client please refer to https://daimler.github.io/sechub/latest/sechub-client.html[SecHub Cient].
 
@@ -46,13 +46,25 @@ You can run the SecHub Client in synchronous and asynchronous mode.  In synchron
 Run the SecHub client within your source folder with parameters and default named sechub.json file:
 [source,groovy]
 ----
-sh "sechub -project ${projectName} -apitoken ${apiToken} -user ${userid} -server ${server} scan"
+stage('Security scan') {
+  // set the environment variables within the scan-stage
+  environment {
+     SECHUB_USERID = credentials('sechub-userid')
+     SECHUB_APITOKEN = credentials('sechub-api-token')
+     SECHUB_SERVER= credentials('sechub-server')
+  }
+}
+steps {
+  script {
+    sh "sechub -project ${projectName} -server ${server} scan"
+  }
+}
 ----
 
 Or provide a configuration file (JSON) as parameter:
 [source,groovy]
 ----
-sh "sechub -configfile config.json -apitoken ${apiToken} -user ${userid} scan"
+sh "sechub -configfile config.json scan"
 ----
 
 For details to the SecHub configuration file please see https://daimler.github.io/sechub/latest/sechub-client.html#sechub-configuration[SecHub configuration].

@@ -4,4 +4,4 @@
 
 === How can I integrate SecHub into Jenkins?
 
-Please refer to link:Examples[Examples]
+Please refer to link:Examples#jenkins-integration-example[Examples]

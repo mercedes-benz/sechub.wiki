@@ -56,7 +56,7 @@ stage('Security scan') {
 }
 steps {
   script {
-    sh "sechub -project ${projectName} -server ${server} scan"
+    sh "sechub -project ${projectName} scan"
   }
 }
 ----

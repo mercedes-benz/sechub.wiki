@@ -2,4 +2,6 @@
 
 == Frequently asked questions (FAQ)
 
-=== How can integrate SecHub into my Jenkins?
+=== How can I integrate SecHub into Jenkins?
+
+Please refer to link:Examples.asciidoc[Examples]

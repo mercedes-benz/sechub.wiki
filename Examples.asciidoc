@@ -38,12 +38,12 @@ image::https://github.com/Daimler/sechub/wiki/download/examples/sechub-report-61
 == Jenkins integration example
 A working example of a Jenkinsfile can be found within the SecHub project in the https://github.com/Daimler/sechub/blob/develop/continous-integration-multibranch-pipeline.jenkins[continous-integration-multibranch-pipeline.jenkins] file.
 
-For the documentation of the SecHub client please refer to https://daimler.github.io/sechub/latest/sechub-client.html[SecHub Cient].
+For the documentation of the SecHub client please refer to https://daimler.github.io/sechub/latest/sechub-client.html[SecHub Client].
 
 === Scan with SecHub Client
 You can run the SecHub Client in synchronous and asynchronous mode.  In synchronous mode your build will break if it isn't "green" (`sechub scan`). Whereat in asynchronous mode it will not break your CI/CD pipeline (`sechub scanAsync`).
 
-Run the SecHub client within your source folder with parameters and default named sechub.json file:
+Run the SecHub client within your source folder with parameters and default named `sechub.json` file:
 [source,groovy]
 ----
 stage('Security scan') {
@@ -53,10 +53,10 @@ stage('Security scan') {
      SECHUB_APITOKEN = credentials('sechub-api-token')
      SECHUB_SERVER= credentials('sechub-server')
   }
-}
-steps {
-  script {
-    sh "sechub -project ${projectName} scan"
+  steps {
+    script {
+      sh "sechub -project ${projectName} scan"
+    }
   }
 }
 ----
@@ -64,7 +64,7 @@ steps {
 Or provide a configuration file (JSON) as parameter:
 [source,groovy]
 ----
-sh "sechub -configfile config.json scan"
+sh "sechub -configfile otherconfig.json scan"
 ----
 
 For details to the SecHub configuration file please see https://daimler.github.io/sechub/latest/sechub-client.html#sechub-configuration[SecHub configuration].

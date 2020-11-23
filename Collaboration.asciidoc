@@ -28,6 +28,6 @@ We have following standard branches
   For minor changes we have a special minor change issue and also a corresponding minor change branch. + 
   Developers will create a PR (pull request) to merger their feature branch to `develop` branch, what will be done by an maintainer.
 - `hotfix` +
-  We use this for urgent fixes of an already deployed version and is only related to master (release) branch.
-  E.g. we have released version `0.13.0` and started developed of new features in feature branch and decendants. After a while we have found a problem in released version `0.13.0`. In this case we merge `master` to `hotfix` fix the problem inside the `hotfix` branch, merge solution back to `master` and start a release of ``0.13.1` as described at https://github.com/Daimler/sechub/projects/1
+  We use this for urgent fixes of an already deployed version. It is only related to master (release) branch.
+  E.g. we have released version `0.13.0` and started development of new features in a feature branch and descendants. After a while we have found a problem in the released version `0.13.0`. In this case we merge `master` to `hotfix` fix the problem inside the `hotfix` branch, merge solution back to `master` and start a release of `0.13.1` as described at https://github.com/Daimler/sechub/projects/1
 

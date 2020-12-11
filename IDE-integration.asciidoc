@@ -42,7 +42,7 @@ At the moment there is no integration in VSCode/Codium/Eclipse Theia, but we are
      | ongoing
 |Support MITRE CWE ID 
      | >=v0.2.0 (see https://github.com/Daimler/sechub-plugin-eclipse/issues/3#issuecomment-743390862[issue])
-     | ongoing  
+     | ongoing  (see https://github.com/Daimler/sechub-plugin-intellij/issues/6[issue])
      | ongoing
 
 |===

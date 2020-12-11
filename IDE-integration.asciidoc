@@ -1,0 +1,21 @@
+For Eclipse and IntelliJ there exists dedicated plugins. The VSCode/Codium and Eclipse Thea plugin is coming soon.
+
+
+
+[cols=4*, options="header" title="Feature list and availability"]
+|===
+|Feature |Eclipse IDE |IntelliJ  | VSCode/Codium/Eclipse Theia
+|Import reports from file system 
+     | >=v0.1.2 
+     | >=v0.1.2  
+     | ongoing
+|Call hierarchy for SAST findings  
+     | >=v0.1.2  
+     | >=v0.1.2  
+     | ongoing
+|Support MITRE CWE ID 
+     | >=v0.2.0 (see https://github.com/Daimler/sechub-plugin-eclipse/issues/3#issuecomment-743390862[issue])
+     | ongoing  
+     | ongoing
+
+|===

@@ -24,7 +24,7 @@ This will provide each IDE community with same feature sets . At the moment we g
 - project: https://github.com/Daimler/sechub-plugin-intellij
 
 === VSCode/Codium/Eclipse Theia
-At the moment there is no integration in VSCode/Codium/Eclipse Theiabut we are working on it!
+At the moment there is no integration in VSCode/Codium/Eclipse Theia, but we are working on it!
 
 
 == Feature list /Overview of implementation status in IDE variants

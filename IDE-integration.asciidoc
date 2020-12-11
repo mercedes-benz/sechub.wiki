@@ -27,7 +27,8 @@ This will provide each IDE community with same feature sets . At the moment we g
 At the moment there is no integration in VSCode/Codium/Eclipse Theia, but we are working on it!
 
 
-== Feature list /Overview of implementation status in IDE variants
+== Overview
+Here a Feature list /Overview of implementation status in IDE variants
 
 [cols=4*, options="header" title="Feature list and availability"]
 |===

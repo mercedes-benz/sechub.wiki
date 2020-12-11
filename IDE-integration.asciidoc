@@ -10,7 +10,7 @@ It's planned to provide mostly all user REST call features into all sechub plugi
 At the moment we are working at finalization of openapi3 generation - to have stable, generateable and supported REST clients for java and also for javascript (typescript). 
 
 When this has been finished, we will provide step by step the possiblities of the REST API into the plugins.
-We will handle ALL of the IDEs as first class citizens, so, when we provide one feature of REST into a plugin we will provide the functionality also for the other IDEs and only after this has been done, we concentrate on next implementation.
+We will handle ALL of the IDEs as first class citizens, so, when we provide one feature of REST into a plugin we will provide the functionality also for the other IDEs and only after this has been done, we concentrate on next implementation of main features.
 
 This will provide each IDE community with same feature sets . At the moment we got the eclipse and intellij plugin in alpha state and ready to import code scan reports. VSCode/VSCodium and Eclipse Theia integration is currently under development.
 

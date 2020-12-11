@@ -65,12 +65,6 @@ Please refer to https://github.com/Daimler/sechub/wiki/Documentation[documentati
 
 == IDE integrations
 
-=== Eclipse
-- marketplace: https://marketplace.eclipse.org/content/sechub
-- project: https://github.com/Daimler/sechub-plugin-eclipse
-
-=== IntelliJ (planned)
-At the moment there is no integration in IDEA (IntelliJ) but we are working on it!
-
+Please look at https://github.com/Daimler/sechub/wiki/IDE-integration
 
 

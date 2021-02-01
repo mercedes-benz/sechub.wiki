@@ -11,29 +11,30 @@ endif::[]
 
 
 == Simple example report
-This is an example containing only one "yellow" finding - so easy to understand.
+This is an example containing only one "red" finding - so easy to understand.
 
 === HTML variant
-image::https://user-images.githubusercontent.com/11644753/66747968-3bee1d80-ee86-11e9-9f35-406dd909820e.png[HTML report]
+
+NOTE: With SecHub release 0.20.0 two new features were introduced into the html report. You can find the direct link to the CWE MITRE article of the corresponding CWE-Id within the `Type` column. This can help you with learning more about the corresponding security finding. In the `Description` column you can now expand the whole callstack analog to the callstack within the JSON report.
+
+image::https://github.com/Daimler/sechub/wiki/download/examples/sechub_report_0a46d53e-b273-40d0-a945-5fc227e32096.png[HTML report]
 
 === JSON variant
-image::https://user-images.githubusercontent.com/11644753/66748627-f6caeb00-ee87-11e9-97b2-7538107bd4c4.png[JSON report (source formatted)]
+image::https://github.com/Daimler/sechub/wiki/download/examples/sechub_report_0a46d53e-b273-40d0-a945-5fc227e32096_json[JSON report (source formatted)]
 
 NOTE: The JSON report will be extended in future, but always be downward compatible.
 
-You can download https://github.com/Daimler/sechub/blob/develop/sechub-other/examples/sechub-reports/codescan-checkmarx-one-yellow-finding-result-beautified.json[beautified JSON] or the https://github.com/Daimler/sechub/blob/develop/sechub-other/examples/sechub-reports/codescan-checkmarx-one-yellow-finding-result.json[origin JSON ] report for last picture.
-
 == "Real life" report example
-Here a real output from an older SecHub scan (scanned itself) - you will find output files to download below picture.
+Here is a real output from an older SecHub scan (scanned itself) - you will find output files to download below picture.
 
-NOTE: The scan was done with SecHub server V0.14.0
+NOTE: The scan was done with SecHub server V0.20.0
 
 image::https://github.com/Daimler/sechub/wiki/download/examples/sechub-report-6199731506976218894_f1d02a9d-5e1b-4f52-99e5-401854ccf936.png[HTLM report image]
 
 === Download
-- https://github.com/Daimler/sechub/wiki/download/examples/sechub-report-6199731506976218894_f1d02a9d-5e1b-4f52-99e5-401854ccf936.html[HTML report]
+- https://github.com/Daimler/sechub/wiki/download/examples/sechub_report_0a46d53e-b273-40d0-a945-5fc227e32096.html[HTML report]
 
-- https://github.com/Daimler/sechub/wiki/download/examples/sechub-report-6199731506976218894_f1d02a9d-5e1b-4f52-99e5-401854ccf936.json[JSON report]
+- https://github.com/Daimler/sechub/wiki/download/examples/sechub_report_0a46d53e-b273-40d0-a945-5fc227e32096.json[JSON report]
 
 == Jenkins integration example
 A working example of a Jenkinsfile can be found within the SecHub project in the https://github.com/Daimler/sechub/blob/develop/continous-integration-multibranch-pipeline.jenkins[continous-integration-multibranch-pipeline.jenkins] file.

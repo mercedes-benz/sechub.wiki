@@ -1,0 +1,1052 @@
+{
+   "jobUUID": "0a46d53e-b273-40d0-a945-5fc227e32096",
+   "result": {
+      "count": 0,
+      "findings": [
+         {
+            "id": 1,
+            "name": "Command Injection",
+            "severity": "HIGH",
+            "code": {
+               "location": "Python/Python2/argument_injection.py",
+               "line": 7,
+               "column": 15,
+               "source": "    args = sys.argv[1:]",
+               "relevantPart": "argv",
+               "calls": {
+                  "location": "Python/Python2/argument_injection.py",
+                  "line": 7,
+                  "column": 21,
+                  "source": "    args = sys.argv[1:]",
+                  "relevantPart": "slice",
+                  "calls": {
+                     "location": "Python/Python2/argument_injection.py",
+                     "line": 7,
+                     "column": 5,
+                     "source": "    args = sys.argv[1:]",
+                     "relevantPart": "args",
+                     "calls": {
+                        "location": "Python/Python2/argument_injection.py",
+                        "line": 8,
+                        "column": 26,
+                        "source": "    arguments = ' '.join(args)",
+                        "relevantPart": "args",
+                        "calls": {
+                           "location": "Python/Python2/argument_injection.py",
+                           "line": 8,
+                           "column": 21,
+                           "source": "    arguments = ' '.join(args)",
+                           "relevantPart": "join",
+                           "calls": {
+                              "location": "Python/Python2/argument_injection.py",
+                              "line": 8,
+                              "column": 5,
+                              "source": "    arguments = ' '.join(args)",
+                              "relevantPart": "arguments",
+                              "calls": {
+                                 "location": "Python/Python2/argument_injection.py",
+                                 "line": 9,
+                                 "column": 30,
+                                 "source": "    command = \"ls {}\".format(arguments)",
+                                 "relevantPart": "arguments",
+                                 "calls": {
+                                    "location": "Python/Python2/argument_injection.py",
+                                    "line": 9,
+                                    "column": 23,
+                                    "source": "    command = \"ls {}\".format(arguments)",
+                                    "relevantPart": "format",
+                                    "calls": {
+                                       "location": "Python/Python2/argument_injection.py",
+                                       "line": 9,
+                                       "column": 5,
+                                       "source": "    command = \"ls {}\".format(arguments)",
+                                       "relevantPart": "command",
+                                       "calls": {
+                                          "location": "Python/Python2/argument_injection.py",
+                                          "line": 11,
+                                          "column": 15,
+                                          "source": "    os.system(command) # Weakness: argument injection; CWE-88",
+                                          "relevantPart": "command"
+                                       }
+                                    }
+                                 }
+                              }
+                           }
+                        }
+                     }
+                  }
+               }
+            },
+            "type": "codeScan",
+            "cweId": 77
+         },
+         {
+            "id": 9,
+            "name": "Uncontrolled Format String",
+            "severity": "MEDIUM",
+            "code": {
+               "location": "Python/Python2/sql_injection.py",
+               "line": 45,
+               "column": 18,
+               "source": "        arg = sys.argv[1]",
+               "relevantPart": "argv",
+               "calls": {
+                  "location": "Python/Python2/sql_injection.py",
+                  "line": 45,
+                  "column": 9,
+                  "source": "        arg = sys.argv[1]",
+                  "relevantPart": "arg",
+                  "calls": {
+                     "location": "Python/Python2/sql_injection.py",
+                     "line": 46,
+                     "column": 14,
+                     "source": "        main(arg)",
+                     "relevantPart": "arg",
+                     "calls": {
+                        "location": "Python/Python2/sql_injection.py",
+                        "line": 6,
+                        "column": 10,
+                        "source": "def main(arg):",
+                        "relevantPart": "arg",
+                        "calls": {
+                           "location": "Python/Python2/sql_injection.py",
+                           "line": 28,
+                           "column": 66,
+                           "source": "    sql_command = \"SELECT * FROM USERS WHERE EMAIL='{}';\".format(arg) # Weakness: The argument is passed into the SQL command; CWE-89",
+                           "relevantPart": "arg",
+                           "calls": {
+                              "location": "Python/Python2/sql_injection.py",
+                              "line": 28,
+                              "column": 59,
+                              "source": "    sql_command = \"SELECT * FROM USERS WHERE EMAIL='{}';\".format(arg) # Weakness: The argument is passed into the SQL command; CWE-89",
+                              "relevantPart": "format",
+                              "calls": {
+                                 "location": "Python/Python2/sql_injection.py",
+                                 "line": 28,
+                                 "column": 5,
+                                 "source": "    sql_command = \"SELECT * FROM USERS WHERE EMAIL='{}';\".format(arg) # Weakness: The argument is passed into the SQL command; CWE-89",
+                                 "relevantPart": "sql_command",
+                                 "calls": {
+                                    "location": "Python/Python2/sql_injection.py",
+                                    "line": 30,
+                                    "column": 27,
+                                    "source": "    cursor = conn.execute(sql_command)",
+                                    "relevantPart": "sql_command",
+                                    "calls": {
+                                       "location": "Python/Python2/sql_injection.py",
+                                       "line": 30,
+                                       "column": 19,
+                                       "source": "    cursor = conn.execute(sql_command)",
+                                       "relevantPart": "execute",
+                                       "calls": {
+                                          "location": "Python/Python2/sql_injection.py",
+                                          "line": 30,
+                                          "column": 5,
+                                          "source": "    cursor = conn.execute(sql_command)",
+                                          "relevantPart": "cursor",
+                                          "calls": {
+                                             "location": "Python/Python2/sql_injection.py",
+                                             "line": 32,
+                                             "column": 18,
+                                             "source": "    result_set = cursor.fetchall()",
+                                             "relevantPart": "cursor",
+                                             "calls": {
+                                                "location": "Python/Python2/sql_injection.py",
+                                                "line": 32,
+                                                "column": 25,
+                                                "source": "    result_set = cursor.fetchall()",
+                                                "relevantPart": "fetchall",
+                                                "calls": {
+                                                   "location": "Python/Python2/sql_injection.py",
+                                                   "line": 32,
+                                                   "column": 5,
+                                                   "source": "    result_set = cursor.fetchall()",
+                                                   "relevantPart": "result_set",
+                                                   "calls": {
+                                                      "location": "Python/Python2/sql_injection.py",
+                                                      "line": 35,
+                                                      "column": 20,
+                                                      "source": "        for row in result_set:",
+                                                      "relevantPart": "result_set",
+                                                      "calls": {
+                                                         "location": "Python/Python2/sql_injection.py",
+                                                         "line": 36,
+                                                         "column": 19,
+                                                         "source": "            print row",
+                                                         "relevantPart": "row",
+                                                         "calls": {
+                                                            "location": "Python/Python2/sql_injection.py",
+                                                            "line": 36,
+                                                            "column": 13,
+                                                            "source": "            print row",
+                                                            "relevantPart": "print"
+                                                         }
+                                                      }
+                                                   }
+                                                }
+                                             }
+                                          }
+                                       }
+                                    }
+                                 }
+                              }
+                           }
+                        }
+                     }
+                  }
+               }
+            },
+            "type": "codeScan",
+            "cweId": 134
+         },
+         {
+            "id": 10,
+            "name": "Uncontrolled Format String",
+            "severity": "MEDIUM",
+            "code": {
+               "location": "Python/Python2/sql_injection.py",
+               "line": 45,
+               "column": 18,
+               "source": "        arg = sys.argv[1]",
+               "relevantPart": "argv",
+               "calls": {
+                  "location": "Python/Python2/sql_injection.py",
+                  "line": 45,
+                  "column": 9,
+                  "source": "        arg = sys.argv[1]",
+                  "relevantPart": "arg",
+                  "calls": {
+                     "location": "Python/Python2/sql_injection.py",
+                     "line": 46,
+                     "column": 14,
+                     "source": "        main(arg)",
+                     "relevantPart": "arg",
+                     "calls": {
+                        "location": "Python/Python2/sql_injection.py",
+                        "line": 6,
+                        "column": 10,
+                        "source": "def main(arg):",
+                        "relevantPart": "arg",
+                        "calls": {
+                           "location": "Python/Python2/sql_injection.py",
+                           "line": 28,
+                           "column": 66,
+                           "source": "    sql_command = \"SELECT * FROM USERS WHERE EMAIL='{}';\".format(arg) # Weakness: The argument is passed into the SQL command; CWE-89",
+                           "relevantPart": "arg",
+                           "calls": {
+                              "location": "Python/Python2/sql_injection.py",
+                              "line": 28,
+                              "column": 59,
+                              "source": "    sql_command = \"SELECT * FROM USERS WHERE EMAIL='{}';\".format(arg) # Weakness: The argument is passed into the SQL command; CWE-89",
+                              "relevantPart": "format",
+                              "calls": {
+                                 "location": "Python/Python2/sql_injection.py",
+                                 "line": 28,
+                                 "column": 5,
+                                 "source": "    sql_command = \"SELECT * FROM USERS WHERE EMAIL='{}';\".format(arg) # Weakness: The argument is passed into the SQL command; CWE-89",
+                                 "relevantPart": "sql_command",
+                                 "calls": {
+                                    "location": "Python/Python2/sql_injection.py",
+                                    "line": 29,
+                                    "column": 51,
+                                    "source": "    print \"SQL Command to be executed: {}\".format(sql_command)",
+                                    "relevantPart": "sql_command",
+                                    "calls": {
+                                       "location": "Python/Python2/sql_injection.py",
+                                       "line": 29,
+                                       "column": 44,
+                                       "source": "    print \"SQL Command to be executed: {}\".format(sql_command)",
+                                       "relevantPart": "format",
+                                       "calls": {
+                                          "location": "Python/Python2/sql_injection.py",
+                                          "line": 29,
+                                          "column": 5,
+                                          "source": "    print \"SQL Command to be executed: {}\".format(sql_command)",
+                                          "relevantPart": "print"
+                                       }
+                                    }
+                                 }
+                              }
+                           }
+                        }
+                     }
+                  }
+               }
+            },
+            "type": "codeScan",
+            "cweId": 134
+         },
+         {
+            "id": 11,
+            "name": "Uncontrolled Format String",
+            "severity": "MEDIUM",
+            "code": {
+               "location": "Python/Python3/sql_injection.py",
+               "line": 45,
+               "column": 18,
+               "source": "        arg = sys.argv[1]",
+               "relevantPart": "argv",
+               "calls": {
+                  "location": "Python/Python3/sql_injection.py",
+                  "line": 45,
+                  "column": 9,
+                  "source": "        arg = sys.argv[1]",
+                  "relevantPart": "arg",
+                  "calls": {
+                     "location": "Python/Python3/sql_injection.py",
+                     "line": 46,
+                     "column": 14,
+                     "source": "        main(arg)",
+                     "relevantPart": "arg",
+                     "calls": {
+                        "location": "Python/Python3/sql_injection.py",
+                        "line": 6,
+                        "column": 10,
+                        "source": "def main(arg):",
+                        "relevantPart": "arg",
+                        "calls": {
+                           "location": "Python/Python3/sql_injection.py",
+                           "line": 28,
+                           "column": 66,
+                           "source": "    sql_command = \"SELECT * FROM USERS WHERE EMAIL='{}';\".format(arg) # Weakness: The argument is passed into the SQL command; CWE-89",
+                           "relevantPart": "arg",
+                           "calls": {
+                              "location": "Python/Python3/sql_injection.py",
+                              "line": 28,
+                              "column": 59,
+                              "source": "    sql_command = \"SELECT * FROM USERS WHERE EMAIL='{}';\".format(arg) # Weakness: The argument is passed into the SQL command; CWE-89",
+                              "relevantPart": "format",
+                              "calls": {
+                                 "location": "Python/Python3/sql_injection.py",
+                                 "line": 28,
+                                 "column": 5,
+                                 "source": "    sql_command = \"SELECT * FROM USERS WHERE EMAIL='{}';\".format(arg) # Weakness: The argument is passed into the SQL command; CWE-89",
+                                 "relevantPart": "sql_command",
+                                 "calls": {
+                                    "location": "Python/Python3/sql_injection.py",
+                                    "line": 30,
+                                    "column": 27,
+                                    "source": "    cursor = conn.execute(sql_command)",
+                                    "relevantPart": "sql_command",
+                                    "calls": {
+                                       "location": "Python/Python3/sql_injection.py",
+                                       "line": 30,
+                                       "column": 19,
+                                       "source": "    cursor = conn.execute(sql_command)",
+                                       "relevantPart": "execute",
+                                       "calls": {
+                                          "location": "Python/Python3/sql_injection.py",
+                                          "line": 30,
+                                          "column": 5,
+                                          "source": "    cursor = conn.execute(sql_command)",
+                                          "relevantPart": "cursor",
+                                          "calls": {
+                                             "location": "Python/Python3/sql_injection.py",
+                                             "line": 32,
+                                             "column": 18,
+                                             "source": "    result_set = cursor.fetchall()",
+                                             "relevantPart": "cursor",
+                                             "calls": {
+                                                "location": "Python/Python3/sql_injection.py",
+                                                "line": 32,
+                                                "column": 25,
+                                                "source": "    result_set = cursor.fetchall()",
+                                                "relevantPart": "fetchall",
+                                                "calls": {
+                                                   "location": "Python/Python3/sql_injection.py",
+                                                   "line": 32,
+                                                   "column": 5,
+                                                   "source": "    result_set = cursor.fetchall()",
+                                                   "relevantPart": "result_set",
+                                                   "calls": {
+                                                      "location": "Python/Python3/sql_injection.py",
+                                                      "line": 35,
+                                                      "column": 20,
+                                                      "source": "        for row in result_set:",
+                                                      "relevantPart": "result_set",
+                                                      "calls": {
+                                                         "location": "Python/Python3/sql_injection.py",
+                                                         "line": 36,
+                                                         "column": 19,
+                                                         "source": "            print(row)",
+                                                         "relevantPart": "row",
+                                                         "calls": {
+                                                            "location": "Python/Python3/sql_injection.py",
+                                                            "line": 36,
+                                                            "column": 13,
+                                                            "source": "            print(row)",
+                                                            "relevantPart": "print"
+                                                         }
+                                                      }
+                                                   }
+                                                }
+                                             }
+                                          }
+                                       }
+                                    }
+                                 }
+                              }
+                           }
+                        }
+                     }
+                  }
+               }
+            },
+            "type": "codeScan",
+            "cweId": 134
+         },
+         {
+            "id": 12,
+            "name": "Uncontrolled Format String",
+            "severity": "MEDIUM",
+            "code": {
+               "location": "Python/Python3/sql_injection.py",
+               "line": 45,
+               "column": 18,
+               "source": "        arg = sys.argv[1]",
+               "relevantPart": "argv",
+               "calls": {
+                  "location": "Python/Python3/sql_injection.py",
+                  "line": 45,
+                  "column": 9,
+                  "source": "        arg = sys.argv[1]",
+                  "relevantPart": "arg",
+                  "calls": {
+                     "location": "Python/Python3/sql_injection.py",
+                     "line": 46,
+                     "column": 14,
+                     "source": "        main(arg)",
+                     "relevantPart": "arg",
+                     "calls": {
+                        "location": "Python/Python3/sql_injection.py",
+                        "line": 6,
+                        "column": 10,
+                        "source": "def main(arg):",
+                        "relevantPart": "arg",
+                        "calls": {
+                           "location": "Python/Python3/sql_injection.py",
+                           "line": 28,
+                           "column": 66,
+                           "source": "    sql_command = \"SELECT * FROM USERS WHERE EMAIL='{}';\".format(arg) # Weakness: The argument is passed into the SQL command; CWE-89",
+                           "relevantPart": "arg",
+                           "calls": {
+                              "location": "Python/Python3/sql_injection.py",
+                              "line": 28,
+                              "column": 59,
+                              "source": "    sql_command = \"SELECT * FROM USERS WHERE EMAIL='{}';\".format(arg) # Weakness: The argument is passed into the SQL command; CWE-89",
+                              "relevantPart": "format",
+                              "calls": {
+                                 "location": "Python/Python3/sql_injection.py",
+                                 "line": 28,
+                                 "column": 5,
+                                 "source": "    sql_command = \"SELECT * FROM USERS WHERE EMAIL='{}';\".format(arg) # Weakness: The argument is passed into the SQL command; CWE-89",
+                                 "relevantPart": "sql_command",
+                                 "calls": {
+                                    "location": "Python/Python3/sql_injection.py",
+                                    "line": 29,
+                                    "column": 51,
+                                    "source": "    print(\"SQL Command to be executed: {}\".format(sql_command))",
+                                    "relevantPart": "sql_command",
+                                    "calls": {
+                                       "location": "Python/Python3/sql_injection.py",
+                                       "line": 29,
+                                       "column": 44,
+                                       "source": "    print(\"SQL Command to be executed: {}\".format(sql_command))",
+                                       "relevantPart": "format",
+                                       "calls": {
+                                          "location": "Python/Python3/sql_injection.py",
+                                          "line": 29,
+                                          "column": 5,
+                                          "source": "    print(\"SQL Command to be executed: {}\".format(sql_command))",
+                                          "relevantPart": "print"
+                                       }
+                                    }
+                                 }
+                              }
+                           }
+                        }
+                     }
+                  }
+               }
+            },
+            "type": "codeScan",
+            "cweId": 134
+         },
+         {
+            "id": 13,
+            "name": "Hardcoded Password in Connection String",
+            "severity": "MEDIUM",
+            "code": {
+               "location": "Go/sql_injection.go",
+               "line": 12,
+               "column": 36,
+               "source": "    db, err := sql.Open(\"sqlite3\", \":memory:\")",
+               "relevantPart": "\":memory:\""
+            },
+            "type": "codeScan",
+            "cweId": 547
+         },
+         {
+            "id": 14,
+            "name": "Inadequate Encryption Strength",
+            "severity": "MEDIUM",
+            "code": {
+               "location": "Scala/RiskyCryptographicAlgorithm.scala",
+               "line": 7,
+               "column": 23,
+               "source": "    sha1Digest.update(password.getBytes())",
+               "relevantPart": "password",
+               "calls": {
+                  "location": "Scala/RiskyCryptographicAlgorithm.scala",
+                  "line": 7,
+                  "column": 31,
+                  "source": "    sha1Digest.update(password.getBytes())",
+                  "relevantPart": "getBytes"
+               }
+            },
+            "type": "codeScan",
+            "cweId": 326
+         },
+         {
+            "id": 15,
+            "name": "Missing HSTS Header",
+            "severity": "MEDIUM",
+            "code": {
+               "location": "PHP/os_injection.php",
+               "line": 1,
+               "column": 0,
+               "source": "<?php",
+               "relevantPart": "$NS_os_injection_e3a72afb"
+            },
+            "type": "codeScan",
+            "cweId": 346
+         },
+         {
+            "id": 16,
+            "name": "Use Of Hardcoded Password",
+            "severity": "LOW",
+            "code": {
+               "location": "Python/Python2/hard_coded_password.py",
+               "line": 23,
+               "column": 16,
+               "source": "    password = \"password12\" # Weakness: using a hard-coded password; CWE-259",
+               "relevantPart": "\"\"password12\"\""
+            },
+            "type": "codeScan",
+            "cweId": 259
+         },
+         {
+            "id": 17,
+            "name": "Use Of Hardcoded Password",
+            "severity": "LOW",
+            "code": {
+               "location": "Python/Python2/hard_coded_password.py",
+               "line": 11,
+               "column": 25,
+               "source": "    expected_password = b\"password123\" # Weakness: using a hard-coded password; CWE-259",
+               "relevantPart": "\"b\"password123\"\""
+            },
+            "type": "codeScan",
+            "cweId": 259
+         },
+         {
+            "id": 18,
+            "name": "Use Of Hardcoded Password",
+            "severity": "LOW",
+            "code": {
+               "location": "Python/Python2/risky_crypto_md5.py",
+               "line": 6,
+               "column": 16,
+               "source": "    password = \"Insecure\" # Weakness: could be detected as hard-coded password; CWE-259",
+               "relevantPart": "\"\"Insecure\"\""
+            },
+            "type": "codeScan",
+            "cweId": 259
+         },
+         {
+            "id": 19,
+            "name": "Use Of Hardcoded Password",
+            "severity": "LOW",
+            "code": {
+               "location": "Python/Python2/risky_crypto_sha1.py",
+               "line": 6,
+               "column": 16,
+               "source": "    password = \"Insecure\" # Weakness: could be detected as hard-coded password; CWE-259",
+               "relevantPart": "\"\"Insecure\"\""
+            },
+            "type": "codeScan",
+            "cweId": 259
+         },
+         {
+            "id": 20,
+            "name": "Use Of Hardcoded Password",
+            "severity": "LOW",
+            "code": {
+               "location": "Python/Python3/hard_coded_password.py",
+               "line": 23,
+               "column": 16,
+               "source": "    password = \"password12\" # Weakness: using a hard-coded password; CWE-259",
+               "relevantPart": "\"\"password12\"\""
+            },
+            "type": "codeScan",
+            "cweId": 259
+         },
+         {
+            "id": 21,
+            "name": "Use Of Hardcoded Password",
+            "severity": "LOW",
+            "code": {
+               "location": "Python/Python3/hard_coded_password.py",
+               "line": 11,
+               "column": 25,
+               "source": "    expected_password = b\"password123\" # Weakness: using a hard-coded password; CWE-259",
+               "relevantPart": "\"b\"password123\"\""
+            },
+            "type": "codeScan",
+            "cweId": 259
+         },
+         {
+            "id": 22,
+            "name": "Use Of Hardcoded Password",
+            "severity": "LOW",
+            "code": {
+               "location": "Python/Python3/risky_crypto_md5.py",
+               "line": 6,
+               "column": 16,
+               "source": "    password = \"Insecure\" # Weakness: could be detected as hard-coded password; CWE-259",
+               "relevantPart": "\"\"Insecure\"\""
+            },
+            "type": "codeScan",
+            "cweId": 259
+         },
+         {
+            "id": 23,
+            "name": "Use Of Hardcoded Password",
+            "severity": "LOW",
+            "code": {
+               "location": "Python/Python3/risky_crypto_sha1.py",
+               "line": 6,
+               "column": 16,
+               "source": "    password = \"Insecure\" # Weakness: could be detected as hard-coded password; CWE-259",
+               "relevantPart": "\"\"Insecure\"\""
+            },
+            "type": "codeScan",
+            "cweId": 259
+         },
+         {
+            "id": 24,
+            "name": "Use of Broken or Risky Cryptographic Algorithm",
+            "severity": "LOW",
+            "code": {
+               "location": "PHP/risky_crypto_md4.php",
+               "line": 4,
+               "column": 23,
+               "source": "    $hexdigest = hash(\"md4\", $password); # Weakness: using MD4 is Risky; CWE-327",
+               "relevantPart": "\"md4\""
+            },
+            "type": "codeScan",
+            "cweId": 327
+         },
+         {
+            "id": 25,
+            "name": "Use of Broken or Risky Cryptographic Algorithm",
+            "severity": "LOW",
+            "code": {
+               "location": "PHP/risky_crypto_md5.php",
+               "line": 4,
+               "column": 18,
+               "source": "    $hexdigest = md5($password); # Weakness: using MD5 is Risky; CWE-327",
+               "relevantPart": "md5"
+            },
+            "type": "codeScan",
+            "cweId": 327
+         },
+         {
+            "id": 26,
+            "name": "Use of Broken or Risky Cryptographic Algorithm",
+            "severity": "LOW",
+            "code": {
+               "location": "PHP/risky_crypto_sha1.php",
+               "line": 4,
+               "column": 18,
+               "source": "    $hexdigest = sha1($password); # Weakness: using SHA1 is Risky; CWE-327",
+               "relevantPart": "sha1"
+            },
+            "type": "codeScan",
+            "cweId": 327
+         },
+         {
+            "id": 27,
+            "name": "Improper Error Handling",
+            "severity": "LOW",
+            "code": {
+               "location": "Go/sql_injection.go",
+               "line": 14,
+               "column": 9,
+               "source": "        panic(err)",
+               "relevantPart": "panic"
+            },
+            "type": "codeScan",
+            "cweId": 248
+         },
+         {
+            "id": 28,
+            "name": "Improper Error Handling",
+            "severity": "LOW",
+            "code": {
+               "location": "Go/sql_injection.go",
+               "line": 19,
+               "column": 9,
+               "source": "        panic(err)",
+               "relevantPart": "panic"
+            },
+            "type": "codeScan",
+            "cweId": 248
+         },
+         {
+            "id": 29,
+            "name": "Use Of Hardcoded Password",
+            "severity": "LOW",
+            "code": {
+               "location": "PHP/risky_crypto_md5.php",
+               "line": 11,
+               "column": 17,
+               "source": "    $password = \"Insecure\"; # Weakness: could be detected as hard-coded password; CWE-259",
+               "relevantPart": "\"Insecure\""
+            },
+            "type": "codeScan",
+            "cweId": 259
+         },
+         {
+            "id": 30,
+            "name": "Use Of Hardcoded Password",
+            "severity": "LOW",
+            "code": {
+               "location": "PHP/risky_crypto_sha1.php",
+               "line": 11,
+               "column": 17,
+               "source": "    $password = \"Insecure\"; # Weakness: could be detected as hard-coded password; CWE-259",
+               "relevantPart": "\"Insecure\""
+            },
+            "type": "codeScan",
+            "cweId": 259
+         },
+         {
+            "id": 31,
+            "name": "Use of Broken or Risky Cryptographic Algorithm",
+            "severity": "LOW",
+            "code": {
+               "location": "Ruby/risky_crypto_md5.rb",
+               "line": 6,
+               "column": 20,
+               "source": "    hexdigest = md5.hexdigest",
+               "relevantPart": "hexdigest"
+            },
+            "type": "codeScan",
+            "cweId": 327
+         },
+         {
+            "id": 32,
+            "name": "Use of Broken or Risky Cryptographic Algorithm",
+            "severity": "LOW",
+            "code": {
+               "location": "Ruby/risky_crypto_sha1.rb",
+               "line": 6,
+               "column": 21,
+               "source": "    hexdigest = sha1.hexdigest",
+               "relevantPart": "hexdigest"
+            },
+            "type": "codeScan",
+            "cweId": 327
+         },
+         {
+            "id": 33,
+            "name": "Use Of Hardcoded Password",
+            "severity": "LOW",
+            "code": {
+               "location": "Ruby/risky_crypto_md5.rb",
+               "line": 13,
+               "column": 17,
+               "source": "    password = \"Insecure\" # Weakness: could be detected as hard-coded password; CWE-259",
+               "relevantPart": "\"Insecure\""
+            },
+            "type": "codeScan",
+            "cweId": 259
+         },
+         {
+            "id": 34,
+            "name": "Use Of Hardcoded Password",
+            "severity": "LOW",
+            "code": {
+               "location": "Ruby/risky_crypto_sha1.rb",
+               "line": 13,
+               "column": 17,
+               "source": "    password = \"Insecure\" # Weakness: could be detected as hard-coded password; CWE-259",
+               "relevantPart": "\"Insecure\""
+            },
+            "type": "codeScan",
+            "cweId": 259
+         },
+         {
+            "id": 35,
+            "name": "Missing Rooted Device Check",
+            "severity": "LOW",
+            "code": {
+               "location": "Kotlin/RiskyCryptographicAlgorithm.kt",
+               "line": 3,
+               "column": 5,
+               "source": "fun main() {",
+               "relevantPart": "main"
+            },
+            "type": "codeScan",
+            "cweId": 693
+         },
+         {
+            "id": 36,
+            "name": "Missing Device Lock Verification",
+            "severity": "LOW",
+            "code": {
+               "location": "Swift/vulnerable-vapor/Sources/Run/main.swift",
+               "line": 4,
+               "column": 5,
+               "source": "var env = try Environment.detect()",
+               "relevantPart": "mainOrphans756894925"
+            },
+            "type": "codeScan",
+            "cweId": 829
+         },
+         {
+            "id": 37,
+            "name": "Missing Jailbreak Check",
+            "severity": "LOW",
+            "code": {
+               "location": "Swift/vulnerable-vapor/Sources/Run/main.swift",
+               "line": 4,
+               "column": 5,
+               "source": "var env = try Environment.detect()",
+               "relevantPart": "mainOrphans756894925"
+            },
+            "type": "codeScan",
+            "cweId": 693
+         },
+         {
+            "id": 38,
+            "name": "Third Party Keyboard Enabled",
+            "severity": "LOW",
+            "code": {
+               "location": "Swift/vulnerable-ios/vulnerable-ios/AppDelegate.swift",
+               "line": 13,
+               "column": 1,
+               "source": "class AppDelegate: UIResponder, UIApplicationDelegate {",
+               "relevantPart": "AppDelegate"
+            },
+            "type": "codeScan",
+            "cweId": 829
+         },
+         {
+            "id": 39,
+            "name": "Information Exposure Through an Error Message",
+            "severity": "LOW",
+            "code": {
+               "location": "Java/RiskyCryptographicAlgorithm.java",
+               "line": 12,
+               "column": 37,
+               "source": "\t\t} catch (NoSuchAlgorithmException e) {",
+               "relevantPart": "e",
+               "calls": {
+                  "location": "Java/RiskyCryptographicAlgorithm.java",
+                  "line": 13,
+                  "column": 4,
+                  "source": "\t\t\te.printStackTrace();",
+                  "relevantPart": "e",
+                  "calls": {
+                     "location": "Java/RiskyCryptographicAlgorithm.java",
+                     "line": 13,
+                     "column": 21,
+                     "source": "\t\t\te.printStackTrace();",
+                     "relevantPart": "printStackTrace"
+                  }
+               }
+            },
+            "type": "codeScan",
+            "cweId": 209
+         },
+         {
+            "id": 40,
+            "name": "Potential Clickjacking on Legacy Browsers",
+            "severity": "LOW",
+            "code": {
+               "location": "PHP/reflected_xss.php",
+               "line": 1,
+               "column": 1,
+               "source": "<?php",
+               "relevantPart": "CxJSNS_11d0cb67"
+            },
+            "type": "codeScan",
+            "cweId": 693
+         },
+         {
+            "id": 41,
+            "name": "Reversible One Way Hash",
+            "severity": "LOW",
+            "code": {
+               "location": "Groovy/RiskyCryptographicAlgorithm.groovy",
+               "line": 7,
+               "column": 34,
+               "source": "        MessageDigest sha1Digest = MessageDigest.getInstance(\"SHA1\"); // Weakness: using SHA1 is Risky; CWE-327",
+               "relevantPart": "getInstance"
+            },
+            "type": "codeScan",
+            "cweId": 328
+         },
+         {
+            "id": 42,
+            "name": "Reversible One Way Hash",
+            "severity": "LOW",
+            "code": {
+               "location": "Java/RiskyCryptographicAlgorithm.java",
+               "line": 9,
+               "column": 57,
+               "source": "\t\t\tMessageDigest sha1Digest = MessageDigest.getInstance(\"SHA1\"); // Weakness: using SHA1 is Risky; CWE-327",
+               "relevantPart": "\"\"SHA1\"\"",
+               "calls": {
+                  "location": "Java/RiskyCryptographicAlgorithm.java",
+                  "line": 9,
+                  "column": 56,
+                  "source": "\t\t\tMessageDigest sha1Digest = MessageDigest.getInstance(\"SHA1\"); // Weakness: using SHA1 is Risky; CWE-327",
+                  "relevantPart": "getInstance"
+               }
+            },
+            "type": "codeScan",
+            "cweId": 328
+         },
+         {
+            "id": 43,
+            "name": "Use Of Hardcoded Password",
+            "severity": "LOW",
+            "code": {
+               "location": "Groovy/RiskyCryptographicAlgorithm.groovy",
+               "line": 6,
+               "column": 16,
+               "source": "        String password = \"Insecure\"; // Warning: could be detected as hard-coded password",
+               "relevantPart": "password"
+            },
+            "type": "codeScan",
+            "cweId": 259
+         },
+         {
+            "id": 44,
+            "name": "Use Of Hardcoded Password",
+            "severity": "LOW",
+            "code": {
+               "location": "Java/RiskyCryptographicAlgorithm.java",
+               "line": 8,
+               "column": 11,
+               "source": "\t\t\tString password = \"Insecure\"; // Warning: could be detected as hard-coded password",
+               "relevantPart": "password"
+            },
+            "type": "codeScan",
+            "cweId": 259
+         },
+         {
+            "id": 45,
+            "name": "Empty Methods",
+            "severity": "INFO",
+            "code": {
+               "location": "Swift/vulnerable-ios/vulnerable-ios/AppDelegate.swift",
+               "line": 28,
+               "column": 10,
+               "source": "    func application(_ application: UIApplication, didDiscardSceneSessions sceneSessions: Set<UISceneSession>) {",
+               "relevantPart": "application:didDiscardSceneSessions:"
+            },
+            "type": "codeScan",
+            "cweId": 398
+         },
+         {
+            "id": 46,
+            "name": "Empty Methods",
+            "severity": "INFO",
+            "code": {
+               "location": "Swift/vulnerable-ios/vulnerable-ios/SceneDelegate.swift",
+               "line": 46,
+               "column": 10,
+               "source": "    func sceneDidDisconnect(_ scene: UIScene) {",
+               "relevantPart": "sceneDidDisconnect:"
+            },
+            "type": "codeScan",
+            "cweId": 398
+         },
+         {
+            "id": 47,
+            "name": "Empty Methods",
+            "severity": "INFO",
+            "code": {
+               "location": "Swift/vulnerable-ios/vulnerable-ios/SceneDelegate.swift",
+               "line": 53,
+               "column": 10,
+               "source": "    func sceneDidBecomeActive(_ scene: UIScene) {",
+               "relevantPart": "sceneDidBecomeActive:"
+            },
+            "type": "codeScan",
+            "cweId": 398
+         },
+         {
+            "id": 48,
+            "name": "Empty Methods",
+            "severity": "INFO",
+            "code": {
+               "location": "Swift/vulnerable-ios/vulnerable-ios/SceneDelegate.swift",
+               "line": 58,
+               "column": 10,
+               "source": "    func sceneWillResignActive(_ scene: UIScene) {",
+               "relevantPart": "sceneWillResignActive:"
+            },
+            "type": "codeScan",
+            "cweId": 398
+         },
+         {
+            "id": 49,
+            "name": "Empty Methods",
+            "severity": "INFO",
+            "code": {
+               "location": "Swift/vulnerable-ios/vulnerable-ios/SceneDelegate.swift",
+               "line": 63,
+               "column": 10,
+               "source": "    func sceneWillEnterForeground(_ scene: UIScene) {",
+               "relevantPart": "sceneWillEnterForeground:"
+            },
+            "type": "codeScan",
+            "cweId": 398
+         },
+         {
+            "id": 50,
+            "name": "Unvalidated Arguments Of Public Methods",
+            "severity": "INFO",
+            "code": {
+               "location": "C#/OsInjection.cs",
+               "line": 6,
+               "column": 38,
+               "source": "    public static void Main(string[] args)",
+               "relevantPart": "args"
+            },
+            "type": "codeScan",
+            "cweId": 0
+         },
+         {
+            "id": 51,
+            "name": "Unused Variable",
+            "severity": "INFO",
+            "code": {
+               "location": "Java/RiskyCryptographicAlgorithm.java",
+               "line": 11,
+               "column": 11,
+               "source": "\t\t\tbyte[] hashValue = sha1Digest.digest();",
+               "relevantPart": "hashValue"
+            },
+            "type": "codeScan",
+            "cweId": 563
+         }
+      ]
+   },
+   "trafficLight": "RED"
+}

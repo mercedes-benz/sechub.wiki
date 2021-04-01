@@ -36,14 +36,14 @@ Here a Feature list /Overview of implementation status in IDE variants
 |Import reports from file system 
      | v0.1.2 
      | v0.1.2  
-     | ongoing
+     | V0.1.0
 |Call hierarchy for SAST findings  
      | v0.1.2  
      | v0.1.2  
-     | ongoing
+     | V0.1.0
 |Support MITRE CWE ID 
      | v0.2.0 (see https://github.com/Daimler/sechub-plugin-eclipse/issues/3#issuecomment-743390862[issue])
      | v0.2.0 (see https://github.com/Daimler/sechub-plugin-intellij/issues/6[issue])
-     | ongoing
+     | V0.1.0
 
 |===

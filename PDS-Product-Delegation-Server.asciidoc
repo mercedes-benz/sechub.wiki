@@ -92,7 +92,7 @@ Caused by: java.lang.IllegalArgumentException: Resource location must not be nul
 At development phase you can simply create this by calling
 `./gradlew ensureLocalhostCertificate` to generate a local certificate - enough for development
 
-When you use pds_dev profile to start this will be automatically used - so your are done.
+When you use `pds_dev` profile to start this will be automatically used - so your are done.
 
 ===== Production
 You have to set following environment variables:

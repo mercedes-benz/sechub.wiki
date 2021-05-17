@@ -6,10 +6,13 @@
 
 Please refer to link:Examples#jenkins-integration-example[Examples]
 
-=== What is DAUI?
+=== What is the DAUI?
 `DAUI` stands for "Developer admin user interface". 
 
 It is a simple wrapper for REST API calls, but also contains some additional convenience features- from a developer perspective. The simple Swing based UI was planned to be used only by developers.
 
 But as long as there is no dedicated Web user interface available the tool can be used as an interim solution.
 It is a simple wrapper for REST API calls, but also contains some convenience features.
+
+=== What is a PDS?
+Please refer to https://github.com/Daimler/sechub/wiki/PDS-Product-Delegation-Server[Product Delegation Server]

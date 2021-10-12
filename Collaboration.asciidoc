@@ -11,7 +11,9 @@ endif::[]
 
 
 == CLA
-Our company demands for every contributor to sign a CLA  (see https://github.com/Daimler/sechub/blob/develop/CONTRIBUTING.md#contributions )
+Our company demands for every contributor to sign a CLA  (see https://github.com/Daimler/sechub/blob/develop/CONTRIBUTING.md#contributions ).
+
+TIP: When you want to contribute to SecHub we need you to sign the CLA.
 
 === In a nushell
 To make it a little bit easier : 

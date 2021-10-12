@@ -1,6 +1,44 @@
 :toc-title: Collaboration documentation
 :toc:
 
+ifdef::env-github[]
+:tip-caption: :bulb:
+:note-caption: :information_source:
+:important-caption: :heavy_exclamation_mark:
+:caution-caption: :fire:
+:warning-caption: :warning:
+endif::[]
+
+
+== CLA
+Our company demands for every contributor to sign a CLA  (see https://github.com/Daimler/sechub/blob/develop/CONTRIBUTING.md#contributions )
+
+=== In a nushell
+To make it a little bit easier : 
+
+1. Download CLA from https://github.com/Daimler/daimler-foss/blob/master/cla/2019-09-11_Daimler_FOSS_CLA_DaimlerTSS.pdf 
+2. print it
+3. sign it yourself
+4. scan it or take a picture and email it to cla-tss@daimler.com
+
+
+After this has been done, we will be able to merge your PRs.
+
+[NOTE]
+====
+We are in the process to automate this and make more convenient for contributors in the near future. + 
+_We are sorry that you have to do this, but after this every other of your commits/PRs can be directly accepted ...  :relaxed:_
+====
+
+
+== How to create pull requests
+
+Please do following:
+1. Fork the repository at `https://github.com/Daimler/sechub.git` via web UI
+2. Create a branch (e.g. "feature-746-rename-to-sechub-api-java") in your forked repository
+3. Make your changes in your branch and push them to your fork
+4. Create a PR from at github.com web ui into our `develop` branch
+
 == Setup
 === Source formatter
 Please look into https://github.com/Daimler/sechub/issues/168 for formatter config files and description for usage

@@ -15,7 +15,7 @@ Our company demands for every contributor to sign a CLA  (see https://github.com
 
 TIP: When you want to contribute to SecHub we need you to sign the CLA.
 
-=== In a nushell
+=== In a nutshell
 To make it a little bit easier : 
 
 1. Download CLA from https://github.com/Daimler/daimler-foss/blob/master/cla/2019-09-11_Daimler_FOSS_CLA_DaimlerTSS.pdf 

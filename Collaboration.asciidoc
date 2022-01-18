@@ -47,6 +47,7 @@ Dedicated short message what done #${issuenr}
 - datail2
 - ...
 ```
+NOTE: Here you MUST add an empty second line between headline and details. It's common practice for GIT.
 
 As an example
 ```

@@ -32,6 +32,31 @@ We are in the process to automate this and make more convenient for contributors
 _We are sorry that you have to do this, but after this every other of your commits/PRs can be directly accepted ...  :relaxed:_
 ====
 
+== Commit messages
+GitHub has the possibility to link commits automatically inside issues when mentioned with #${issueNr} inside the commit headline.
+To make things easier to follow/maintain , please always provide commit message in following style:
+
+```
+Dedicated short message what done #${issuenr}
+```
+or
+```
+Dedicated short message what done #${issuenr}
+
+- detail1
+- datail2
+- ...
+```
+
+As an example
+```
+Described wanted commit message format #868
+
+- added short info in wiki 
+- added examples
+- explained purpose
+```
+
 
 == How to create pull requests
 
@@ -40,6 +65,8 @@ Please do following:
 2. Create a branch (e.g. "feature-746-rename-to-sechub-api-java") in your forked repository
 3. Make your changes in your branch and push them to your fork
 4. Create a PR from at github.com web ui into our `develop` branch
+
+Inside description it's a good way to mention the related issues with "closes #${issueNr}" - this will automatically link the issue and the PR inside the WebUI. It also will close the linked issue automatically when the PR is done!
 
 == Setup
 === Source formatter

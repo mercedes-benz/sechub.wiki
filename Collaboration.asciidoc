@@ -68,13 +68,26 @@ Please do following:
 
 Inside description it's a good way to mention the related issues with "closes #${issueNr}" - this will automatically link the issue and the PR inside the WebUI. It also will close the linked issue automatically when the PR is done!
 
+An example description:
+
+```
+This PR
+- closes #868
+```
+
+So after this PR has been merged the #868 will be automatically closed by GitHub.
+This is a little bit easier for maintainers.
+
+
 == Setup
 === Source formatter
 Please look into https://github.com/Daimler/sechub/issues/168 for formatter config files and description for usage
 
 == Release
 === Planning
-We use GitHub milestones for release planning (see https://github.com/Daimler/sechub/milestones?state=closed[milestones]). So milestones are named to be easy mapped to releases.
+We use GitHub milestones for release planning (see https://github.com/Daimler/sechub/milestones?state=closed[milestones]). So milestones are always exactly named like releases.
+
+We do NEVER change milestones after a release - so our closed issues inside milestones are also our release letter.
 
 === How to release...
 Is described at https://github.com/Daimler/sechub/projects/1[release project page].

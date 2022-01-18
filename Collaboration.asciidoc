@@ -62,6 +62,7 @@ Described wanted commit message format #868
 == How to create pull requests
 
 Please do following:
+
 1. Fork the repository at `https://github.com/Daimler/sechub.git` via web UI
 2. Create a branch (e.g. "feature-746-rename-to-sechub-api-java") in your forked repository
 3. Make your changes in your branch and push them to your fork

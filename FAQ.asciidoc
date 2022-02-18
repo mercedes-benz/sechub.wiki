@@ -1,12 +1,13 @@
 :toc:
+:toc-levels:4
 
-== Frequently asked questions (FAQ)
+= Frequently asked questions (FAQ)
 
-=== How can I integrate SecHub into Jenkins?
+== How can I integrate SecHub into Jenkins?
 
 Please refer to link:Examples#jenkins-integration-example[Examples]
 
-=== What is the DAUI?
+== What is the DAUI?
 `DAUI` stands for "Developer admin user interface". 
 
 It is a simple wrapper for REST API calls, but also contains some additional convenience features- from a developer perspective. The simple Swing based UI was planned to be used only by developers.
@@ -14,5 +15,10 @@ It is a simple wrapper for REST API calls, but also contains some additional con
 But as long as there is no dedicated Web user interface available the tool can be used as an interim solution.
 It is a simple wrapper for REST API calls, but also contains some convenience features.
 
-=== What is a PDS?
+== What is a PDS?
 Please refer to https://github.com/Daimler/sechub/wiki/PDS-Product-Delegation-Server[Product Delegation Server]
+
+== Contributor questions
+
+=== Is there a good example issue for new contributors ?
+With https://github.com/mercedes-benz/sechub/issues/633[#633] all commits where in a dedicated ordering and do contain detailed information about the different steps which were necesary. See also description in PR at https://github.com/mercedes-benz/sechub/pull/1029

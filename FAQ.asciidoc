@@ -21,4 +21,6 @@ Please refer to https://github.com/Daimler/sechub/wiki/PDS-Product-Delegation-Se
 == Contributor questions
 
 === Is there a good example issue for new contributors ?
-With https://github.com/mercedes-benz/sechub/issues/633[#633] all commits where in a dedicated ordering and do contain detailed information about the different steps which were necesary. See also description in PR at https://github.com/mercedes-benz/sechub/pull/1029
+With https://github.com/mercedes-benz/sechub/issues/633[#633] all commits where in a dedicated ordering and do contain detailed information about the different steps which were necessary. 
+
+Please look also into the PR description at https://github.com/mercedes-benz/sechub/pull/1029

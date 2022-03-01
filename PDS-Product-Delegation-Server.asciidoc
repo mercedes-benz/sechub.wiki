@@ -2,9 +2,9 @@
 
 == About PDS
 PDS stands for `Product Delegation Server` and is a way to provide easy integration of CLI tools having no REST interface.
-It was introduced with https://github.com/Daimler/sechub/releases/tag/v0.16.0-server[v0.16.0-server]
+It was introduced with https://github.com/mercedes-benz/sechub/releases/tag/v0.16.0-server[v0.16.0-server]
 
-Documentation (and more details) can be found at https://daimler.github.io/sechub/latest/sechub-product-delegation-server.html
+Documentation (and more details) can be found at https://mercedes-benz.github.io/sechub/latest/sechub-product-delegation-server.html
 
 == PDS FAQ
 Here some hints about starting and troubleshooting
@@ -12,7 +12,7 @@ Here some hints about starting and troubleshooting
 === How can I test PDS server feature when cloning repository from scratch?
 
 ```
-git clone https://github.com/Daimler/sechub.git
+git clone https://github.com/mercedes-benz/sechub.git
 cd sechub
 ./gradlew ensureLocalhostCertificate build startIntegrationTestPDS
 ```
@@ -58,7 +58,7 @@ org.springframework.context.ApplicationContextException: Unable to start web ser
                at org.springframework.boot.SpringApplication.run(SpringApplication.java:315)
                at org.springframework.boot.SpringApplication.run(SpringApplication.java:1226)
                at org.springframework.boot.SpringApplication.run(SpringApplication.java:1215)
-               at com.daimler.sechub.pds.ProductDelegationServerApplication.main(ProductDelegationServerApplication.java:13)
+               at com.mercedes-benz.sechub.pds.ProductDelegationServerApplication.main(ProductDelegationServerApplication.java:13)
                at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
                at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
                at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
@@ -102,7 +102,7 @@ You have to set following environment variables:
 - `PDS_SSL_KEYSTORE_ALIAS` your alias used inside your key file
 
 ===== Where is certificate lookup defined?
-It is defined in spring profile "pds_server" - e.g. for branch "develop" you can look at https://github.com/Daimler/sechub/blob/develop/sechub-pds/src/main/resources/application-pds_server.yml
+It is defined in spring profile "pds_server" - e.g. for branch "develop" you can look at https://github.com/mercedes-benz/sechub/blob/develop/sechub-pds/src/main/resources/application-pds_server.yml
 
 
 

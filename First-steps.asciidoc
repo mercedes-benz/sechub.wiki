@@ -10,7 +10,7 @@ endif::[]
 
 == Documentation
 === GitHub pages
-Please look at https://daimler.github.io/sechub/ here you find links to latest SecHub documentation readable online.
+Please look at https://mercedes-benz.github.io/sechub/ here you find links to latest SecHub documentation readable online.
 
 === Videos
 ==== How to setup SecHub from scratch and bring an integration test server instance alive
@@ -32,8 +32,8 @@ from root folder of cloned repository. After gradle task has finished, you will 
 == Development setup
 
 Please refer to + 
-https://daimler.github.io/sechub/latest/sechub-techdoc.html#development-setup[Online documentation] or direct 
-https://github.com/Daimler/sechub/blob/master/sechub-doc/src/docs/asciidoc/documents/techdoc/01_development_setup.adoc[Asciidoc file]
+https://mercedes-benz.github.io/sechub/latest/sechub-techdoc.html#development-setup[Online documentation] or direct 
+https://github.com/mercedes-benz/sechub/blob/master/sechub-doc/src/docs/asciidoc/documents/techdoc/01_development_setup.adoc[Asciidoc file]
 
 == Test with mocked environment
 
@@ -54,13 +54,13 @@ Simplest way to start an integration test server with mocked product executors, 
 ----
 from root folder.
 
-TIP: Of course you can do this from your IDE as well, or even with real products. Please refer to https://daimler.github.io/sechub/latest/sechub-techdoc.html#test-use-real-products[online technical documentation] for more details.
+TIP: Of course you can do this from your IDE as well, or even with real products. Please refer to https://mercedes-benz.github.io/sechub/latest/sechub-techdoc.html#test-use-real-products[online technical documentation] for more details.
 
 === Developer Admin UI
 ==== Launch from IDE
 NOTE: This is a very spartanic admin UI, only for developers - but it works.
 
-Launch `com.daimler.sechub.developertools.admin.ui.DeveloperAdministrationUI` with
+Launch `com.mercedes-benz.sechub.developertools.admin.ui.DeveloperAdministrationUI` with
 ----
 -Dsechub.developertools.admin.integrationtestserver=true
 -Dsechub.developertools.admin.server=localhost
@@ -84,7 +84,7 @@ As server you have to use `localhost` and port `8443` thats all.
 == Build setup 
 
 Please refer to + 
-https://github.com/Daimler/sechub/blob/master/sechub-doc/src/docs/asciidoc/documents/techdoc/05_build.adoc
+https://github.com/mercedes-benz/sechub/blob/master/sechub-doc/src/docs/asciidoc/documents/techdoc/05_build.adoc
 
 
 

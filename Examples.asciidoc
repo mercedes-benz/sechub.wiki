@@ -17,10 +17,10 @@ This is an example containing only one "red" finding - so easy to understand.
 
 NOTE: With SecHub release 0.20.0 two new features were introduced into the html report. You can find the direct link to the CWE MITRE article of the corresponding CWE-Id within the `Type` column. This can help you with learning more about the corresponding security finding. In the `Description` column you can now expand the whole callstack analog to the callstack within the JSON report.
 
-image::https://github.com/Daimler/sechub/wiki/download/examples/sechub_report_0a46d53e-b273-40d0-a945-5fc227e32096.png[HTML report]
+image::https://github.com/mercedes-benz/sechub/wiki/download/examples/sechub_report_0a46d53e-b273-40d0-a945-5fc227e32096.png[HTML report]
 
 === JSON variant
-image::https://github.com/Daimler/sechub/wiki/download/examples/sechub_report_0a46d53e-b273-40d0-a945-5fc227e32096_json[JSON report (source formatted)]
+image::https://github.com/mercedes-benz/sechub/wiki/download/examples/sechub_report_0a46d53e-b273-40d0-a945-5fc227e32096_json[JSON report (source formatted)]
 
 NOTE: The JSON report will be extended in future, but always be downward compatible.
 
@@ -29,17 +29,17 @@ Here is a real output from an older SecHub scan (scanned itself) - you will find
 
 NOTE: The scan was done with SecHub server V0.20.0
 
-image::https://github.com/Daimler/sechub/wiki/download/examples/sechub_report_0a46d53e-b273-40d0-a945-5fc227e32096.png[HTML report]
+image::https://github.com/mercedes-benz/sechub/wiki/download/examples/sechub_report_0a46d53e-b273-40d0-a945-5fc227e32096.png[HTML report]
 
 === Download
-- https://github.com/Daimler/sechub/wiki/download/examples/sechub_report_0a46d53e-b273-40d0-a945-5fc227e32096.html[HTML report]
+- https://github.com/mercedes-benz/sechub/wiki/download/examples/sechub_report_0a46d53e-b273-40d0-a945-5fc227e32096.html[HTML report]
 
-- https://github.com/Daimler/sechub/wiki/download/examples/sechub_report_0a46d53e-b273-40d0-a945-5fc227e32096.json[JSON report]
+- https://github.com/mercedes-benz/sechub/wiki/download/examples/sechub_report_0a46d53e-b273-40d0-a945-5fc227e32096.json[JSON report]
 
 == Jenkins integration example
-A working example of a Jenkinsfile can be found within the SecHub project in the https://github.com/Daimler/sechub/blob/develop/continous-integration-multibranch-pipeline.jenkins[continous-integration-multibranch-pipeline.jenkins] file.
+A working example of a Jenkinsfile can be found within the SecHub project in the https://github.com/mercedes-benz/sechub/blob/develop/continous-integration-multibranch-pipeline.jenkins[continous-integration-multibranch-pipeline.jenkins] file.
 
-For the documentation of the SecHub client please refer to https://daimler.github.io/sechub/latest/sechub-client.html[SecHub Client].
+For the documentation of the SecHub client please refer to https://mercedes-benz.github.io/sechub/latest/sechub-client.html[SecHub Client].
 
 === Scan with SecHub Client
 You can run the SecHub Client in synchronous and asynchronous mode.  In synchronous mode your build will break if it isn't "green" (`sechub scan`). Whereat in asynchronous mode it will not break your CI/CD pipeline (`sechub scanAsync`).
@@ -68,4 +68,4 @@ Or provide a configuration file (JSON) as parameter:
 sh "sechub -configfile otherconfig.json scan"
 ----
 
-For details to the SecHub configuration file please see https://daimler.github.io/sechub/latest/sechub-client.html#sechub-configuration[SecHub configuration].
+For details to the SecHub configuration file please see https://mercedes-benz.github.io/sechub/latest/sechub-client.html#sechub-configuration[SecHub configuration].

@@ -17,11 +17,11 @@ This will provide each IDE community with same feature sets . At the moment we g
 == Integrations
 === Eclipse IDE
 - marketplace: https://marketplace.eclipse.org/content/sechub
-- project: https://github.com/Daimler/sechub-plugin-eclipse
+- project: https://github.com/mercedes-benz/sechub-plugin-eclipse
 
 === IntelliJ
 - marketplace: https://plugins.jetbrains.com/plugin/15424-sechub (inside alpha channel)
-- project: https://github.com/Daimler/sechub-plugin-intellij
+- project: https://github.com/mercedes-benz/sechub-plugin-intellij
 
 === VSCode/Codium/Eclipse Theia
 At the moment there is no integration in VSCode/Codium/Eclipse Theia, but we are working on it!
@@ -42,8 +42,8 @@ Here a Feature list /Overview of implementation status in IDE variants
      | v0.1.2  
      | V0.1.0
 |Support MITRE CWE ID 
-     | v0.2.0 (see https://github.com/Daimler/sechub-plugin-eclipse/issues/3#issuecomment-743390862[issue])
-     | v0.2.0 (see https://github.com/Daimler/sechub-plugin-intellij/issues/6[issue])
+     | v0.2.0 (see https://github.com/mercedes-benz/sechub-plugin-eclipse/issues/3#issuecomment-743390862[issue])
+     | v0.2.0 (see https://github.com/mercedes-benz/sechub-plugin-intellij/issues/6[issue])
      | V0.1.0
 
 |===

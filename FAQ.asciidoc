@@ -16,7 +16,7 @@ But as long as there is no dedicated Web user interface available the tool can b
 It is a simple wrapper for REST API calls, but also contains some convenience features.
 
 == What is a PDS?
-Please refer to https://github.com/Daimler/sechub/wiki/PDS-Product-Delegation-Server[Product Delegation Server]
+Please refer to https://github.com/mercedes-benz/sechub/wiki/PDS-Product-Delegation-Server[Product Delegation Server]
 
 == Contributor questions
 

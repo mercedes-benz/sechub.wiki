@@ -11,14 +11,14 @@ endif::[]
 
 
 == CLA
-Our company demands for every contributor to sign a CLA  (see https://github.com/Daimler/sechub/blob/develop/CONTRIBUTING.md#contributions ).
+Our company demands for every contributor to sign a CLA  (see https://github.com/mercedes-benz/sechub/blob/develop/CONTRIBUTING.md#contributions ).
 
 TIP: When you want to contribute to SecHub we need you to sign the CLA.
 
 === In a nutshell
 To make it a little bit easier : 
 
-1. Download CLA from https://github.com/Daimler/daimler-foss/blob/master/cla/2019-09-11_Daimler_FOSS_CLA_DaimlerTSS.pdf 
+1. Download CLA from https://github.com/mercedes-benz/daimler-foss/blob/master/cla/2019-09-11_Daimler_FOSS_CLA_DaimlerTSS.pdf 
 2. print it
 3. sign it yourself
 4. scan it or take a picture and email it to cla-tss@daimler.com
@@ -63,7 +63,7 @@ Described wanted commit message format #868
 
 Please do following:
 
-1. Fork the repository at `https://github.com/Daimler/sechub.git` via web UI
+1. Fork the repository at `https://github.com/mercedes-benz/sechub.git` via web UI
 2. Create a branch (e.g. "feature-746-rename-to-sechub-api-java") in your forked repository
 3. Make your changes in your branch and push them to your fork
 4. Create a PR from at github.com web ui into our `develop` branch
@@ -83,21 +83,21 @@ This is a little bit easier for maintainers.
 
 == Setup
 === Source formatter
-Please look into https://github.com/Daimler/sechub/issues/168 for formatter config files and description for usage
+Please look into https://github.com/mercedes-benz/sechub/issues/168 for formatter config files and description for usage
 
 == Release
 === Planning
-We use GitHub milestones for release planning (see https://github.com/Daimler/sechub/milestones?state=closed[milestones]). So milestones are always exactly named like releases.
+We use GitHub milestones for release planning (see https://github.com/mercedes-benz/sechub/milestones?state=closed[milestones]). So milestones are always exactly named like releases.
 
 We do NEVER change milestones after a release - so our closed issues inside milestones are also our release letter.
 
 === How to release...
-Is described at https://github.com/Daimler/sechub/projects/1[release project page].
+Is described at https://github.com/mercedes-benz/sechub/projects/1[release project page].
 
 === History
-Finished releases, corresponding artifacts etc. can be found at https://github.com/Daimler/sechub/releases[releases].
+Finished releases, corresponding artifacts etc. can be found at https://github.com/mercedes-benz/sechub/releases[releases].
 
-We use https://github.com/Daimler/sechub/milestones?state=closed[closed milestones] as release letters and link them inside the releases. For an example look at https://github.com/Daimler/sechub/releases/tag/v0.13.1-server[`v0.13.1-server` release]
+We use https://github.com/mercedes-benz/sechub/milestones?state=closed[closed milestones] as release letters and link them inside the releases. For an example look at https://github.com/mercedes-benz/sechub/releases/tag/v0.13.1-server[`v0.13.1-server` release]
 
 == Branching model
 We have following standard branches
@@ -106,10 +106,10 @@ We have following standard branches
   Master branch is used for releases. Will always represent latest version and is always merged from `develop` or `hotfix` branch.
 - `develop` +
   Here the development of the next releases is done. +
-  For every new feature we normally create a corresponding feature branch with name pattern: `feature-${issueNr}-${shortDescription}`. For example: Issue https://github.com/Daimler/sechub/issues/68[#68] should have a feature branch named `feature-68-optimize-codescan-result-report` +
+  For every new feature we normally create a corresponding feature branch with name pattern: `feature-${issueNr}-${shortDescription}`. For example: Issue https://github.com/mercedes-benz/sechub/issues/68[#68] should have a feature branch named `feature-68-optimize-codescan-result-report` +
   For minor changes we have a special minor change issue and also a corresponding minor change branch. + 
   Developers will create a PR (pull request) to merger their feature branch to `develop` branch, what will be done by an maintainer.
 - `hotfix` +
   We use this for urgent fixes of an already deployed version. It is only related to master (release) branch.
-  E.g. we have released version `0.13.0` and started development of new features in a feature branch and descendants. After a while we have found a problem in the released version `0.13.0`. In this case we merge `master` to `hotfix` fix the problem inside the `hotfix` branch, merge solution back to `master` and start a release of `0.13.1` as described at https://github.com/Daimler/sechub/projects/1
+  E.g. we have released version `0.13.0` and started development of new features in a feature branch and descendants. After a while we have found a problem in the released version `0.13.0`. In this case we merge `master` to `hotfix` fix the problem inside the `hotfix` branch, merge solution back to `master` and start a release of `0.13.1` as described at https://github.com/mercedes-benz/sechub/projects/1
 

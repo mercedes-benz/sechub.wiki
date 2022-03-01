@@ -16,9 +16,9 @@ We use milestones to group issues. Same semantic as for releases is used, except
 So Milestone `1.0.0` represents a major change (SecHub became open source) and `1.1.0` will be a minor change, so
 normal feature development, non critical bug fixes etc. 
 
-If there are problems with releases the related milestone will be used for the hotfix milestone. E.g. When we got a problem with `client 1.5.0` which is contained inside `1.0.0` milestone (see https://github.com/Daimler/sechub/milestone/1[milestone text] ) we would create milestone `1.0.1` and assign the bug issue to this milestone.
+If there are problems with releases the related milestone will be used for the hotfix milestone. E.g. When we got a problem with `client 1.5.0` which is contained inside `1.0.0` milestone (see https://github.com/mercedes-benz/sechub/milestone/1[milestone text] ) we would create milestone `1.0.1` and assign the bug issue to this milestone.
 
 Milestones are used as release letters. Simply click on the milestone and look at closed issues inside.
 
 == Overview of released versions
-Please look at https://github.com/Daimler/sechub/releases
+Please look at https://github.com/mercedes-benz/sechub/releases

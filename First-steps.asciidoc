@@ -60,7 +60,7 @@ TIP: Of course you can do this from your IDE as well, or even with real products
 ==== Launch from IDE
 NOTE: This is a very spartanic admin UI, only for developers - but it works.
 
-Launch `com.mercedes-benz.sechub.developertools.admin.ui.DeveloperAdministrationUI` with
+Launch `com.mercedesbenz.sechub.developertools.admin.ui.DeveloperAdministrationUI` with
 ----
 -Dsechub.developertools.admin.integrationtestserver=true
 -Dsechub.developertools.admin.server=localhost

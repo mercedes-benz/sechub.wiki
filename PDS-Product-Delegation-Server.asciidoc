@@ -58,7 +58,7 @@ org.springframework.context.ApplicationContextException: Unable to start web ser
                at org.springframework.boot.SpringApplication.run(SpringApplication.java:315)
                at org.springframework.boot.SpringApplication.run(SpringApplication.java:1226)
                at org.springframework.boot.SpringApplication.run(SpringApplication.java:1215)
-               at com.mercedes-benz.sechub.pds.ProductDelegationServerApplication.main(ProductDelegationServerApplication.java:13)
+               at com.mercedesbenz.sechub.pds.ProductDelegationServerApplication.main(ProductDelegationServerApplication.java:13)
                at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
                at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
                at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)

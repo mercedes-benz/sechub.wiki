@@ -18,7 +18,7 @@ TIP: When you want to contribute to SecHub we need you to sign the CLA.
 === In a nutshell
 To make it a little bit easier : 
 
-1. Download CLA from https://github.com/mercedes-benz/daimler-foss/blob/master/cla/2019-09-11_Daimler_FOSS_CLA_DaimlerTSS.pdf 
+1. Download CLA from https://github.com/mercedes-benz/foss/blob/master/cla/2022-04-25_MB_FOSS_CLA_MBTI.pdf
 2. print it
 3. sign it yourself
 4. scan it or take a picture and email it to cla-tss@daimler.com

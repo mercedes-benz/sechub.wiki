@@ -1,4 +1,4 @@
-=== General
+== General
 
 SecHub has got much documentation available in Asciidoc format.
 
@@ -7,9 +7,9 @@ https://mercedes-benz.github.io/sechub/
 
 If you want to have the newest documentation you can read or generate documentation as described at https://github.com/mercedes-benz/sechub/tree/master/sechub-doc - or take a look at https://youtu.be/_TpI_5KSmN8[YouTube Video] explaining steps in a short video.
 
-==== How to document
+== How to document
 
-===== Generation of files
+=== Generation of files
 If you want to make contribution to the documentation you must know some parts:
 
 The complete content of https://mercedes-benz.github.io/sechub/ is generated.
@@ -20,7 +20,7 @@ Some parts of the documentation (asciidoc) itself is generated as well by code i
 
 TIP: For more information about the generation part take a look at https://mercedes-benz.github.io/sechub/latest/sechub-techdoc.html#section-documentation.
 
-===== Changing documentation
+=== Changing documentation in IDE
 Open and change the dedicated `.adoc` file you want to change in an editor which is able to render Asciidoc. 
 
 There are dedicated free IDE extensions for Asciidoc available:
@@ -28,7 +28,7 @@ There are dedicated free IDE extensions for Asciidoc available:
 - Eclipse: https://marketplace.eclipse.org/content/asciidoctor-editor
 - IntelliJ: https://plugins.jetbrains.com/plugin/7391-asciidoc
 - VSCode: https://marketplace.visualstudio.com/items?itemName=asciidoctor.asciidoctor-vscode
-- VSCodium/Eclipse Theia: https://open-vsx.org/extension/asciidoctor/asciidoctor-vscode
+- VSCodium/Theia: https://open-vsx.org/extension/asciidoctor/asciidoctor-vscode
 
 The mentioned plugins/extensions have all a preview mode, so changes can be seen directly.
 

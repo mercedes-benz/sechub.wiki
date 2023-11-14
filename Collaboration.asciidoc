@@ -13,11 +13,6 @@ endif::[]
 == CLA
 Our company demands for every contributor to sign a CLA  (see https://github.com/mercedes-benz/sechub/blob/develop/CONTRIBUTING.md#contributions ).
 
-[NOTE]
-====
-We are in the process to automate this and make more convenient for contributors in the near future. + 
-_We are sorry that you have to do this, but after this every other of your commits/PRs can be directly accepted ...  :relaxed:_
-====
 
 == Commit messages
 GitHub has the possibility to link commits automatically inside issues when mentioned with #${issueNr} inside the commit headline.

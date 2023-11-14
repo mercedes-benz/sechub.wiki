@@ -13,19 +13,6 @@ endif::[]
 == CLA
 Our company demands for every contributor to sign a CLA  (see https://github.com/mercedes-benz/sechub/blob/develop/CONTRIBUTING.md#contributions ).
 
-TIP: When you want to contribute to SecHub we need you to sign the CLA.
-
-=== In a nutshell
-To make it a little bit easier : 
-
-1. Download CLA from https://github.com/mercedes-benz/foss/blob/master/cla/2022-04-25_MB_FOSS_CLA_MBTI.pdf
-2. print it
-3. sign it yourself
-4. scan it or take a picture and email it to CLA-mbti@mercedes-benz.com
-
-
-After this has been done, we will be able to merge your PRs.
-
 [NOTE]
 ====
 We are in the process to automate this and make more convenient for contributors in the near future. + 

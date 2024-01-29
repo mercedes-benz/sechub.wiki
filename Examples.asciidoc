@@ -36,6 +36,68 @@ image::https://github.com/mercedes-benz/sechub/wiki/download/examples/sechub_rep
 
 - https://github.com/mercedes-benz/sechub/wiki/download/examples/sechub_report_0a46d53e-b273-40d0-a945-5fc227e32096.json[JSON report]
 
+== Azure Devops integration example
+
+=== Scan With Sechub Client
+You can run the SecHub Client in synchronous and asynchronous mode.  In synchronous mode your build will break if it isn't "green" (`sechub scan`). Whereat in asynchronous mode it will not break your CI/CD pipeline (`sechub scanAsync`).
+
+**Before running the sechub scan.yaml file make sure that you have sechub client installed in your pipeline:**
+[source,yaml]
+----
+
+   - task: Bash@3
+            displayName: Install Sechub scanner
+            inputs:
+              targetType: inline
+              script: |
+                cd /tmp
+                CLIENT_VERSION=$(curl -s https://mercedes-benz.github.io/sechub/latest/client-download.html | grep https://github.com/mercedes-benz/sechub/ | awk -F '-' '{print $NF}' | sed 's/.zip">//')
+                curl -L -o sechub-cli.zip https://github.com/mercedes-benz/sechub/releases/download/v$CLIENT_VERSION-client/sechub-cli-$CLIENT_VERSION.zip
+                unzip sechub-cli.zip
+                sudo cp platform/linux-amd64/sechub /usr/local/bin
+----
+
+Run the SecHub client:
+[source,yaml]
+----
+parameters:
+- name: azureServiceConnection
+  type: string
+
+steps:
+- task: AzureKeyVault@2
+  inputs:
+    azureSubscription: ${{ parameters.azureServiceConnection }}
+    KeyVaultName: "your keyvault name"
+    SecretsFilter: "sechub-token" //add your sechub-apitoken as secret "sechub-token" in the keyvault
+    RunAsPreJob: false
+
+- task: Bash@3
+  displayName: Run Sechub Scan
+  inputs:
+    targetType: inline
+    script: |
+      export SECHUB_APITOKEN=$(sechub-token)
+      export SECHUB_USERID="your userid"
+      export SECHUB_SERVER="sechub server url"
+      CONFIG_FILE_PATH="path to 'sechub.json'"
+      sechub -configfile $CONFIG_FILE_PATH -reportformat html scan
+      mkdir -p $(System.DefaultWorkingDirectory)/scan-reports
+      mv *.html $(System.DefaultWorkingDirectory)/scan-reports
+  env:
+      Sechub-Token: $(sechub-token)
+
+- task: PublishBuildArtifacts@1
+  displayName: Publish Sechub Scan Reports
+  inputs:
+    PathtoPublish: $(System.DefaultWorkingDirectory)/scan-reports
+    artifactName: 'sechub-scan-reports'
+
+----
+
+For details to the SecHub configuration file please see https://mercedes-benz.github.io/sechub/latest/sechub-client.html#sechub-configuration[SecHub configuration].
+
+
 == Jenkins integration example
 A working example of a Jenkinsfile can be found within the SecHub project in the https://github.com/mercedes-benz/sechub/blob/develop/continous-integration-multibranch-pipeline.jenkins[continous-integration-multibranch-pipeline.jenkins] file.
 

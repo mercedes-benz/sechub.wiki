@@ -20,7 +20,7 @@ NOTE: With SecHub release 0.20.0 two new features were introduced into the html 
 image::https://github.com/mercedes-benz/sechub/wiki/download/examples/sechub_report_0a46d53e-b273-40d0-a945-5fc227e32096.png[HTML report]
 
 === JSON variant
-image::https://github.com/mercedes-benz/sechub/wiki/download/examples/sechub_report_0a46d53e-b273-40d0-a945-5fc227e32096_json[JSON report (source formatted)]
+image::https://github.com/mercedes-benz/sechub/wiki/download/examples/sechub_report_0a46d53e-b273-40d0-a945-5fc227e32096_json.png[JSON report (source formatted)]
 
 NOTE: The JSON report will be extended in future, but always be downward compatible.
 

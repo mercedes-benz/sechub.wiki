@@ -10,88 +10,74 @@ ifdef::env-github[]
 endif::[]
 
 
-== CLA
-Our company demands for every contributor to sign a CLA  (see https://github.com/mercedes-benz/sechub/blob/develop/CONTRIBUTING.md#contributions ).
+// == CLA
+// Our company demands for every contributor to sign a CLA  (see https://github.com/mercedes-benz/sechub/blob/develop/CONTRIBUTING.md#contributions ).
 
 
-== Commit messages
-GitHub has the possibility to link commits automatically inside issues when mentioned with #${issueNr} inside the commit headline.
-To make things easier to follow/maintain , please always provide commit message in following style:
+// == Commit messages
+// GitHub has the possibility to link commits automatically inside issues when mentioned with #${issueNr} inside the commit headline.
+// To make things easier to follow/maintain , please always provide commit message in following style:
 
-```
-Dedicated short message what done #${issuenr}
-```
-or
-```
-Dedicated short message what done #${issuenr}
+// ```
+// Dedicated short message what done #${issuenr}
+// ```
+// or
+// ```
+// Dedicated short message what done #${issuenr}
 
-- detail1
-- datail2
-- ...
-```
-NOTE: Here you MUST add an empty second line between headline and details. It's common practice for GIT.
+// - detail1
+// - datail2
+// - ...
+// ```
+// NOTE: Here you MUST add an empty second line between headline and details. It's common practice for GIT.
 
-As an example
-```
-Described wanted commit message format #868
+// As an example
+// ```
+// Described wanted commit message format #868
 
-- added short info in wiki 
-- added examples
-- explained purpose
-```
-
-
-== How to create pull requests
-
-Please do following:
-
-1. Fork the repository at `https://github.com/mercedes-benz/sechub.git` via web UI
-2. Create a branch (e.g. "feature-746-rename-to-sechub-api-java") in your forked repository
-3. Make your changes in your branch and push them to your fork
-4. Create a PR from at github.com web ui into our `develop` branch
-
-Inside description it's a good way to mention the related issues with "closes #${issueNr}" - this will automatically link the issue and the PR inside the WebUI. It also will close the linked issue automatically when the PR is done!
-
-An example description:
-
-```
-This PR
-- closes #868
-```
-
-So after this PR has been merged the #868 will be automatically closed by GitHub.
-This is a little bit easier for maintainers.
+// - added short info in wiki
+// - added examples
+// - explained purpose
+// ```
 
 
-== Setup
-=== Source formatter
-Please look into https://github.com/mercedes-benz/sechub/issues/168 for formatter config files and description for usage
+// == How to create pull requests
 
-== Release
-=== Planning
-We use GitHub milestones for release planning (see https://github.com/mercedes-benz/sechub/milestones?state=closed[milestones]). So milestones are always exactly named like releases.
+// Please do following:
 
-We do NEVER change milestones after a release - so our closed issues inside milestones are also our release letter.
+// 1. Fork the repository at `https://github.com/mercedes-benz/sechub.git` via web UI
+// 2. Create a branch (e.g. "feature-746-rename-to-sechub-api-java") in your forked repository
+// 3. Make your changes in your branch and push them to your fork
+// 4. Create a PR from at github.com web ui into our `develop` branch
 
-=== How to release...
-Is described at https://github.com/mercedes-benz/sechub/projects/1[release project page].
+// Inside description it's a good way to mention the related issues with "closes #${issueNr}" - this will automatically link the issue and the PR inside the WebUI. It also will close the linked issue automatically when the PR is done!
 
-=== History
-Finished releases, corresponding artifacts etc. can be found at https://github.com/mercedes-benz/sechub/releases[releases].
+// An example description:
 
-We use https://github.com/mercedes-benz/sechub/milestones?state=closed[closed milestones] as release letters and link them inside the releases. For an example look at https://github.com/mercedes-benz/sechub/releases/tag/v0.13.1-server[`v0.13.1-server` release]
+// ```
+// This PR
+// - closes #868
+// ```
 
-== Branching model
-We have following standard branches
+// So after this PR has been merged the #868 will be automatically closed by GitHub.
+// This is a little bit easier for maintainers.
 
-- `master` +
-  Master branch is used for releases. Will always represent latest version and is always merged from `develop` or `hotfix` branch.
-- `develop` +
-  Here the development of the next releases is done. +
-  For every new feature we normally create a corresponding feature branch with name pattern: `feature-${issueNr}-${shortDescription}`. For example: Issue https://github.com/mercedes-benz/sechub/issues/68[#68] should have a feature branch named `feature-68-optimize-codescan-result-report` +
-  For minor changes we have a special minor change issue and also a corresponding minor change branch. + 
-  Developers will create a PR (pull request) to merger their feature branch to `develop` branch, what will be done by an maintainer.
-- `hotfix` +
-  We use this for urgent fixes of an already deployed version. It is only related to master (release) branch.
-  E.g. we have released version `0.13.0` and started development of new features in a feature branch and descendants. After a while we have found a problem in the released version `0.13.0`. In this case we merge `master` to `hotfix` fix the problem inside the `hotfix` branch, merge solution back to `master` and start a release of `0.13.1` as described at https://github.com/mercedes-benz/sechub/projects/1
 
+// == Setup
+// === Source formatter
+// Please look into https://github.com/mercedes-benz/sechub/issues/168 for formatter config files and description for usage
+
+
+=== Changing documentation in IDE
+Open and change the dedicated `.adoc` file you want to change in an editor which is able to render Asciidoc.
+
+There are dedicated free IDE extensions for Asciidoc available:
+
+- Eclipse: https://marketplace.eclipse.org/content/asciidoctor-editor
+- IntelliJ: https://plugins.jetbrains.com/plugin/7391-asciidoc
+- VSCode: https://marketplace.visualstudio.com/items?itemName=asciidoctor.asciidoctor-vscode
+- VSCodium/Theia: https://open-vsx.org/extension/asciidoctor/asciidoctor-vscode
+
+The mentioned plugins/extensions have all a preview mode, so changes can be seen directly.
+
+Add your documentation changes to Git, commit, push and create a PR...

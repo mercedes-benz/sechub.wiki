@@ -1,10 +1,10 @@
 :toc:
 
-== About PDS
-PDS stands for `Product Delegation Server` and is a way to provide easy integration of CLI tools having no REST interface.
-It was introduced with https://github.com/mercedes-benz/sechub/releases/tag/v0.16.0-server[v0.16.0-server]
+// == About PDS
+// PDS stands for `Product Delegation Server` and is a way to provide easy integration of CLI tools having no REST interface.
+// It was introduced with https://github.com/mercedes-benz/sechub/releases/tag/v0.16.0-server[v0.16.0-server]
 
-Documentation (and more details) can be found at https://mercedes-benz.github.io/sechub/latest/sechub-product-delegation-server.html
+// Documentation (and more details) can be found at https://mercedes-benz.github.io/sechub/latest/sechub-product-delegation-server.html
 
 == PDS FAQ
 Here some hints about starting and troubleshooting
@@ -17,7 +17,7 @@ cd sechub
 ./gradlew ensureLocalhostCertificate build startIntegrationTestPDS
 ```
 
-This will generate a random certificate for development and start an PDS server in `integrationtest` profile which uses former generated (self signed) certificate.
+This will start a PDS server in `integrationtest` mode which uses a generated self signed certificate.
 
 *And what now?*
 We build a standalone (developer) admin UI - as long as there is no dedicated WebUI avaible for SecHub we will use this developer tool.

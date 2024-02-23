@@ -6,41 +6,27 @@ ifdef::env-github[]
 :warning-caption: :warning:
 endif::[]
 
-== General
+// == General
 
-SecHub has got much documentation available in Asciidoc format.
+// SecHub has got much documentation available in Asciidoc format.
 
-With every release or bugfixes in documentation will be generated and made available at
-https://mercedes-benz.github.io/sechub/
+// With every release or bugfixes in documentation will be generated and made available at
+// https://mercedes-benz.github.io/sechub/
 
-If you want to have the newest documentation you can read or generate documentation as described at https://github.com/mercedes-benz/sechub/tree/master/sechub-doc - or take a look at https://youtu.be/_TpI_5KSmN8[YouTube Video] explaining steps in a short video.
+// If you want to have the newest documentation you can read or generate documentation as described at https://github.com/mercedes-benz/sechub/tree/master/sechub-doc - or take a look at https://youtu.be/_TpI_5KSmN8[YouTube Video] explaining steps in a short video.
 
 == How to contribute to documentation
 
-=== Technical details
-If you want to make contribution to the documentation you must know some parts:
+// === Technical details
+// If you want to make contribution to the documentation you must know some parts:
 
-- For documentation we use https://docs.asciidoctor.org/asciidoctor/latest/[Asciidoctor].
-- The complete content of https://mercedes-benz.github.io/sechub/ is generated. 
-- Each of the generated documentation files have one main https://docs.asciidoctor.org/asciidoctor/latest/[asciidoc]. document. +
-  All main documents are located at https://github.com/mercedes-benz/sechub/blob/develop/sechub-doc/src/docs/asciidoc/[src/docs/asciidoc].  As an example: For https://mercedes-benz.github.io/sechub/latest/sechub-client.html[sechub-client.html] the main document is https://github.com/mercedes-benz/sechub/blob/develop/sechub-doc/src/docs/asciidoc/sechub-client.adoc[sechub-client.adoc]. Those main files include the sub chapters, diagrams and more.
+// - For documentation we use https://docs.asciidoctor.org/asciidoctor/latest/[Asciidoctor].
+// - The complete content of https://mercedes-benz.github.io/sechub/ is generated.
+// - Each of the generated documentation files have one main https://docs.asciidoctor.org/asciidoctor/latest/[asciidoc]. document. +
+//   All main documents are located at https://github.com/mercedes-benz/sechub/blob/develop/sechub-doc/src/docs/asciidoc/[src/docs/asciidoc].  As an example: For https://mercedes-benz.github.io/sechub/latest/sechub-client.html[sechub-client.html] the main document is https://github.com/mercedes-benz/sechub/blob/develop/sechub-doc/src/docs/asciidoc/sechub-client.adoc[sechub-client.adoc]. Those main files include the sub chapters, diagrams and more.
 
-CAUTION: Please never change `.html` files directly inside the /doc folder - it is all generated only!
+// CAUTION: Please never change `.html` files directly inside the /doc folder - it is all generated only!
 
-Some parts of the documentation (asciidoc) itself is generated as well by code inspection. But these parts are automatically generated on documentation build and cannot be found in Git. 
+// // Some parts of the documentation (asciidoc) itself is generated as well by code inspection. But these parts are automatically generated on documentation build and cannot be found in Git.
 
-TIP: For more information about the generation part take a look at https://mercedes-benz.github.io/sechub/latest/sechub-techdoc.html#section-documentation.
-
-=== Changing documentation in IDE
-Open and change the dedicated `.adoc` file you want to change in an editor which is able to render Asciidoc. 
-
-There are dedicated free IDE extensions for Asciidoc available:
-
-- Eclipse: https://marketplace.eclipse.org/content/asciidoctor-editor
-- IntelliJ: https://plugins.jetbrains.com/plugin/7391-asciidoc
-- VSCode: https://marketplace.visualstudio.com/items?itemName=asciidoctor.asciidoctor-vscode
-- VSCodium/Theia: https://open-vsx.org/extension/asciidoctor/asciidoctor-vscode
-
-The mentioned plugins/extensions have all a preview mode, so changes can be seen directly.
-
-Add your documentation changes to Git, commit, push and create a PR...
+// TIP: For more information about the generation part take a look at https://mercedes-benz.github.io/sechub/latest/sechub-techdoc.html#section-documentation.

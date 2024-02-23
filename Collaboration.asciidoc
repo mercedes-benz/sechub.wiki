@@ -10,65 +10,7 @@ ifdef::env-github[]
 endif::[]
 
 
-// == CLA
-// Our company demands for every contributor to sign a CLA  (see https://github.com/mercedes-benz/sechub/blob/develop/CONTRIBUTING.md#contributions ).
-
-
-// == Commit messages
-// GitHub has the possibility to link commits automatically inside issues when mentioned with #${issueNr} inside the commit headline.
-// To make things easier to follow/maintain , please always provide commit message in following style:
-
-// ```
-// Dedicated short message what done #${issuenr}
-// ```
-// or
-// ```
-// Dedicated short message what done #${issuenr}
-
-// - detail1
-// - datail2
-// - ...
-// ```
-// NOTE: Here you MUST add an empty second line between headline and details. It's common practice for GIT.
-
-// As an example
-// ```
-// Described wanted commit message format #868
-
-// - added short info in wiki
-// - added examples
-// - explained purpose
-// ```
-
-
-// == How to create pull requests
-
-// Please do following:
-
-// 1. Fork the repository at `https://github.com/mercedes-benz/sechub.git` via web UI
-// 2. Create a branch (e.g. "feature-746-rename-to-sechub-api-java") in your forked repository
-// 3. Make your changes in your branch and push them to your fork
-// 4. Create a PR from at github.com web ui into our `develop` branch
-
-// Inside description it's a good way to mention the related issues with "closes #${issueNr}" - this will automatically link the issue and the PR inside the WebUI. It also will close the linked issue automatically when the PR is done!
-
-// An example description:
-
-// ```
-// This PR
-// - closes #868
-// ```
-
-// So after this PR has been merged the #868 will be automatically closed by GitHub.
-// This is a little bit easier for maintainers.
-
-
-// == Setup
-// === Source formatter
-// Please look into https://github.com/mercedes-benz/sechub/issues/168 for formatter config files and description for usage
-
-
-=== Changing documentation in IDE
+== Changing documentation in IDE
 Open and change the dedicated `.adoc` file you want to change in an editor which is able to render Asciidoc.
 
 There are dedicated free IDE extensions for Asciidoc available:
